@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://sf71.sharepoint.com/sites/govtsite/Lists/Health%20claim/AllItems.aspx",
+      "customActions": {
+        "f090d4df-7372-42e0-934a-d5f35cb94692": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "sampleTextOne": "One item is selected in the list",
+            "sampleTextTwo": "This command is always visible."
+          }
+        }
+      }
+    },
+    "newclaim": {
+      "pageUrl": "https://sf71.sharepoint.com/sites/govtsite/Lists/Health%20claim/AllItems.aspx",
+      "customActions": {
+        "f090d4df-7372-42e0-934a-d5f35cb94692": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "sampleTextOne": "One item is selected in the list",
+            "sampleTextTwo": "This command is always visible."
+          }
+        }
+      }
+    }
+  }
+}

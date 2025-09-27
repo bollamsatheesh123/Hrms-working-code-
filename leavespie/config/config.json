@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "leavespie-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/leavespie/LeavespieWebPart.js",
+          "manifest": "./src/webparts/leavespie/LeavespieWebPart.manifest.json"
+        }
+      ]
+    },
+    "leavespiec-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/leavespiec/LeavespiecWebPart.js",
+          "manifest": "./src/webparts/leavespiec/LeavespiecWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "LeavespieWebPartStrings": "lib/webparts/leavespie/loc/{locale}.js",
+    "LeavespiecWebPartStrings": "lib/webparts/leavespiec/loc/{locale}.js"
+  }
+}

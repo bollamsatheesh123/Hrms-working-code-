@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "pieleaves-client-side-solution",
+    "id": "0e72b6a2-2ad8-47be-acdc-9934e3be3247",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "pieleaves description"
+      },
+      "longDescription": {
+        "default": "pieleaves description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "pieleaves Feature",
+        "description": "The feature that activates elements of the pieleaves solution.",
+        "id": "2ffc3d75-b716-4e9a-9263-2d411c801ecd",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/pieleaves.sppkg"
+  }
+}

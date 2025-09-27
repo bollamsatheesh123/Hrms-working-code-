@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "h-rentryemp-client-side-solution",
+    "id": "cc6fe90e-3514-4db0-a41d-537c89c4fcc1",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "h-rentryemp description"
+      },
+      "longDescription": {
+        "default": "h-rentryemp description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "h-rentryemp Feature",
+        "description": "The feature that activates elements of the h-rentryemp solution.",
+        "id": "b942b2cd-7c4c-4a84-85a4-38ece6c2102e",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/h-rentryemp.sppkg"
+  }
+}

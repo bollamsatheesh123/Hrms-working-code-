@@ -1,0 +1,134 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+/* Wrapper for entire webpart */
+.salarygenerate {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Scrolling HR message */
+.scrollMessage {
+  color: #107c10; /* SharePoint green */
+  font-weight: bold;
+  cursor: pointer;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  display: block;
+  padding: 10px;
+  border: 1px solid #107c10;
+  border-radius: 5px;
+  background-color: #e6f4ea;
+  text-align: left;
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+  span {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scrollText 10s linear infinite;
+  }
+
+  &:hover {
+    background-color: #d0f0c0; /* lighter green on hover */
+  }
+
+  &:hover span {
+    animation-play-state: paused;
+    color: #0b5e07; /* dark green on hover */
+  }
+}
+
+/* Animation keyframes for scrolling */
+@keyframes scrollText {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Form container */
+.salaryForm {
+  margin-top: 20px;
+  background-color: burlywood;
+  padding: 20px;
+  
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Form H3 title */
+.salaryForm h3 {
+  margin-bottom: 15px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  background-color: #f3f3f3;
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+  &:hover {
+    background-color:rosybrown; /* SP blue */
+    color: white;
+  }
+}
+
+/* Form labels */
+.salaryForm label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #333;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: #0078d4; /* label color change on hover */
+  }
+}
+
+/* Form inputs and select */
+.salaryForm input[type="number"],
+.salaryForm select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:focus {
+    border-color: #0078d4;
+    box-shadow: 0 0 5px rgba(0,120,212,0.5);
+    outline: none;
+  }
+}
+
+/* Generate button */
+.salaryForm button {
+  background-color: #0078d4;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+
+  &:hover {
+    background-color: #005a9e;
+    transform: scale(1.05); /* slightly enlarge on hover */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+
+  &:active {
+    transform: scale(0.98); /* small click effect */
+  }
+}

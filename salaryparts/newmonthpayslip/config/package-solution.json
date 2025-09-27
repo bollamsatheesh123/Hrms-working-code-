@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "newmonthpayslip-client-side-solution",
+    "id": "e103d05d-01b6-42b7-8cf3-631f34ba3a19",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "newmonthpayslip description"
+      },
+      "longDescription": {
+        "default": "newmonthpayslip description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "newmonthpayslip Feature",
+        "description": "The feature that activates elements of the newmonthpayslip solution.",
+        "id": "16b6e15d-6dd8-4a34-8ae9-e34bafff9b6f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/newmonthpayslip.sppkg"
+  }
+}

@@ -1,0 +1,168 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.hrmaidatai {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+
+  h2 {
+    text-align: center;
+    color: #1b3a57;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    animation: fadeInDown 0.8s ease forwards;
+  }
+
+  @keyframes fadeInDown {
+    0% { opacity: 0; transform: translateY(-20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: scale(1.01);
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px 12px;
+      text-align: left;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    th {
+      background-color: #1b3a57;
+      color: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+
+    tr {
+      background-color: #ffffff;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+
+      &:nth-child(even) {
+        background-color: #f4f6f8;
+      }
+
+      &:hover {
+        background-color: #cce5ff;
+        transform: scale(1.02);
+        cursor: pointer;
+
+        td {
+          color: #0b3d91;
+          font-weight: 500;
+        }
+      }
+    }
+
+    input, select {
+      width: 100%;
+      padding: 6px 8px;
+      border: 1px solid #bbb;
+      border-radius: 6px;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+      &:focus {
+        border-color: #1b3a57;
+        box-shadow: 0 0 5px rgba(27, 58, 87, 0.5);
+        outline: none;
+      }
+    }
+
+    button {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 6px;
+      margin-right: 5px;
+      background-color: #1b3a57;
+      color: #fff;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+
+      &:hover {
+        background-color: #0b3d91;
+        transform: scale(1.05);
+      }
+
+      &:last-child {
+        background-color: #d9534f;
+
+        &:hover {
+          background-color: #c9302c;
+        }
+      }
+    }
+  }
+  .scrollMessage {
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  cursor: pointer;
+  font-weight: bold;
+  color: red;
+  animation: scroll-left 10s linear infinite;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+
+  .marqueeBlink {
+  animation: blink 1s infinite;
+  font-weight: bold;
+  color: #d32f2f;
+  cursor: pointer;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+
+  // Non-HR scrolling message
+  .nonHRMessage {
+    display: block;
+    width: 100%;
+    background-color: #fff3cd;
+    color: #856404;
+    font-weight: 600;
+    padding: 10px 0;
+    font-size: 1.2rem;
+    border-radius: 6px;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+
+    .scrollText {
+      display: inline-block;
+      padding-left: 100%;
+      animation: scroll-left 12s linear infinite;
+    }
+  }
+
+  @keyframes scroll-left {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+}

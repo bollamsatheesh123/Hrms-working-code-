@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "mainsalarys-client-side-solution",
+    "id": "9c7137c2-5e71-496c-8fe0-19ca784b9678",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "mainsalarys description"
+      },
+      "longDescription": {
+        "default": "mainsalarys description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "mainsalarys Feature",
+        "description": "The feature that activates elements of the mainsalarys solution.",
+        "id": "906a4bbb-6dd2-4dd1-a0e7-868065808657",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/mainsalarys.sppkg"
+  }
+}

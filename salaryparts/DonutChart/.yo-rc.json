@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "donut-chart",
+    "libraryId": "5e15ff4f-419a-4177-8708-f4f939be0c2d",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "donut-chart",
+    "solutionShortDescription": "donut-chart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

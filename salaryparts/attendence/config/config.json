@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "attendence-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/attendence/AttendenceWebPart.js",
+          "manifest": "./src/webparts/attendence/AttendenceWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "AttendenceWebPartStrings": "lib/webparts/attendence/loc/{locale}.js"
+  }
+}

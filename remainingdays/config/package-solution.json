@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "remainingdays-client-side-solution",
+    "id": "74e1fbe0-1eee-4e27-b691-66193e998cab",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "remainingdays description"
+      },
+      "longDescription": {
+        "default": "remainingdays description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "remainingdays Feature",
+        "description": "The feature that activates elements of the remainingdays solution.",
+        "id": "0b90c31d-6cc4-4793-9918-5b28261acd33",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/remainingdays.sppkg"
+  }
+}

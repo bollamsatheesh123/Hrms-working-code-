@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "applicationcustomizer",
+    "libraryId": "06bff55e-1d53-4870-9967-ca74839f3e28",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "applicationcustomizer",
+    "solutionShortDescription": "applicationcustomizer description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.20.0",
+    "libraryName": "leavespie",
+    "libraryId": "e6e2ef56-f438-4e96-bac4-89804c2a1a86",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "leavespie",
+    "solutionShortDescription": "leavespie description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

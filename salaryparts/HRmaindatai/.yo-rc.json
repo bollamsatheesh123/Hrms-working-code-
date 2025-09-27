@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "h-rmaindatai",
+    "libraryId": "1c041b52-9c3a-4350-b52a-8f49c5c3886c",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "h-rmaindatai",
+    "solutionShortDescription": "h-rmaindatai description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

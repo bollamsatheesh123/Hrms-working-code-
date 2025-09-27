@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "healthclaim",
+    "libraryId": "2f7c19b5-984c-4c2c-978d-15765a0344af",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "healthclaim",
+    "solutionShortDescription": "healthclaim description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

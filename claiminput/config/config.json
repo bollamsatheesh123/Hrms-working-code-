@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "claiminput-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/claiminput/ClaiminputWebPart.js",
+          "manifest": "./src/webparts/claiminput/ClaiminputWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ClaiminputWebPartStrings": "lib/webparts/claiminput/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

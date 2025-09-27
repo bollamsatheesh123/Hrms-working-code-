@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "medium",
+    "libraryId": "55eac5eb-dc40-4228-9299-f3a74895e757",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "medium",
+    "solutionShortDescription": "medium description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

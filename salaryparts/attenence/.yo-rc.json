@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "attenence",
+    "libraryId": "baea34bd-32cd-45e8-8e85-231a2d75776a",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "attenence",
+    "solutionShortDescription": "attenence description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

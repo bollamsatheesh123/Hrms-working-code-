@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "leavemanage-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/leavemanage/LeavemanageWebPart.js",
+          "manifest": "./src/webparts/leavemanage/LeavemanageWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "LeavemanageWebPartStrings": "lib/webparts/leavemanage/loc/{locale}.js"
+  }
+}

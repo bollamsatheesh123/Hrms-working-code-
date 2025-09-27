@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "salaryenter",
+    "libraryId": "9680107c-1fb5-4648-ab5f-fb2d030c6bca",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "salaryenter",
+    "solutionShortDescription": "salaryenter description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

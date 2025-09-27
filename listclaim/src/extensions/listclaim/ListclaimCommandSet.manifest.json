@@ -1,0 +1,16 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/command-set-extension-manifest.schema.json",
+  "manifestVersion": 2,
+  "id": "d7213ade-69b7-4c15-bbe7-eed06f304e5b",
+  "alias": "ListclaimCommandSet",
+  "componentType": "Extension",
+  "extensionType": "ListViewCommandSet",
+  "version": "1.0.0",
+  "items": {
+    "NEW_CLAIM": {
+      "title": { "default": "Add NewClaim" },
+      "iconImageUrl": "https://cdn-icons-png.flaticon.com/512/1828/1828817.png",
+      "type": "command"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "presentations",
+    "libraryId": "99f164e6-b743-4eb5-93bb-95461160dd94",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "presentations",
+    "solutionShortDescription": "presentations description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

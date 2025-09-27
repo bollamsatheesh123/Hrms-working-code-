@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "monthlypayslip-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/monthlypayslip/MonthlypayslipWebPart.js",
+          "manifest": "./src/webparts/monthlypayslip/MonthlypayslipWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MonthlypayslipWebPartStrings": "lib/webparts/monthlypayslip/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,144 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+/* Main container */
+.container {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffe5b4; /* softer bisque */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* Heading */
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: #ff7f50; /* coral accent on hover */
+  }
+}
+
+/* User selection container */
+/* User selection container */
+.selectionContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 30px 50px; /* more spacious */
+  margin-bottom: 30px;
+  background-color: #fff3e0;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  }
+
+  /* Month dropdown */
+  .monthDropdown {
+    width: 280px;      /* increase width */
+    min-height: 45px;  /* taller dropdown */
+    font-size: 16px;   /* bigger text */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  /* Year input field */
+  .yearInput {
+    width: 140px;      /* wider input */
+    min-height: 45px;  /* taller input */
+    font-size: 16px;
+    padding: 0 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  /* Load Data button */
+  .ms-Button {
+    min-width: 160px;
+    height: 45px;
+    font-size: 16px;
+
+    &:hover {
+      transform: scale(1.05);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      background-color: #ffb366;
+    }
+  }
+}
+
+/* Chart container */
+.chartContainer {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #fff7eb;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+
+  &:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  }
+
+  canvas {
+    animation: fadeInChart 0.6s ease-in-out;
+  }
+}
+
+/* Paragraphs */
+p {
+  text-align: center;
+  color: #888;
+  font-size: 16px;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: #555;
+  }
+}
+
+/* Chart fade-in animation */
+@keyframes fadeInChart {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Optional: subtle pulse for interactive chart slices */
+.chartContainer .chartjs-render-monitor {
+  transition: transform 0.3s ease;
+}
+
+.chartContainer .chartjs-render-monitor:hover {
+  transform: scale(1.02);
+}

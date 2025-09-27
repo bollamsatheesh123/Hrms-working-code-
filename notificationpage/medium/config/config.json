@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "mediumprioty-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/mediumprioty/MediumpriotyWebPart.js",
+          "manifest": "./src/webparts/mediumprioty/MediumpriotyWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MediumpriotyWebPartStrings": "lib/webparts/mediumprioty/loc/{locale}.js"
+  }
+}

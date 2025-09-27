@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "remainingdays",
+    "libraryId": "74e1fbe0-1eee-4e27-b691-66193e998cab",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "remainingdays",
+    "solutionShortDescription": "remainingdays description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

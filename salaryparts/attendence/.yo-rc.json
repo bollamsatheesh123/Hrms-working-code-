@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "attendence",
+    "libraryId": "38aa2e67-fe44-4d67-a006-db5d4b01ec4b",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "attendence",
+    "solutionShortDescription": "attendence description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

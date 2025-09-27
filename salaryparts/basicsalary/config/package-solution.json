@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "basicsalary-client-side-solution",
+    "id": "d37c69b9-cfc4-420e-9938-dcdbd166bd16",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "basicsalary description"
+      },
+      "longDescription": {
+        "default": "basicsalary description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "basicsalary Feature",
+        "description": "The feature that activates elements of the basicsalary solution.",
+        "id": "d100d8b4-05f2-4334-840a-4bc21cfdfb1c",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/basicsalary.sppkg"
+  }
+}

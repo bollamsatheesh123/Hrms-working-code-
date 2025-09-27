@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "salaryenter-client-side-solution",
+    "id": "9680107c-1fb5-4648-ab5f-fb2d030c6bca",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "salaryenter description"
+      },
+      "longDescription": {
+        "default": "salaryenter description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "salaryenter Feature",
+        "description": "The feature that activates elements of the salaryenter solution.",
+        "id": "18761c5c-f3f5-427f-8062-5655654d5dbe",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/salaryenter.sppkg"
+  }
+}

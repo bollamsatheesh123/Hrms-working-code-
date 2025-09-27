@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "h-rdata",
+    "libraryId": "e4030b60-9d67-4fae-b8d3-01960a7fa433",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "HRdata",
+    "solutionShortDescription": "HRdata description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

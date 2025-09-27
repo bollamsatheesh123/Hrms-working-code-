@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "gaugechart",
+    "libraryId": "f42595d8-ffce-4291-a8da-7bad280edba8",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "gaugechart",
+    "solutionShortDescription": "gaugechart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

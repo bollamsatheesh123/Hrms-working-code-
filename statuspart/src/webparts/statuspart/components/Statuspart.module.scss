@@ -1,0 +1,52 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+/* Statuspart.module.scss */
+
+.statuspart {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Dialog styles */
+.statuspart .ms-Dialog {
+  max-width: 400px;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+.statuspart .ms-TextField-wrapper {
+  margin-bottom: 20px;
+}
+
+.statuspart .ms-Dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* DetailsList table styles */
+.statuspart .ms-DetailsList {
+  margin-top: 20px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.statuspart .ms-DetailsHeader {
+  background-color: #0078d4;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.statuspart .ms-DetailsRow {
+  &:hover {
+    background-color: #f3f2f1;
+  }
+}
+
+.statuspart .ms-DetailsRow-cell {
+  padding: 8px 12px;
+}

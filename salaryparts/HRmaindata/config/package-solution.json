@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "h-rmaindata-client-side-solution",
+    "id": "11db7393-c066-4952-bb44-46d2d616cbea",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "h-rmaindata description"
+      },
+      "longDescription": {
+        "default": "h-rmaindata description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "h-rmaindata Feature",
+        "description": "The feature that activates elements of the h-rmaindata solution.",
+        "id": "a0d63b26-2625-4bc1-bc3c-065de606f4c8",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/h-rmaindata.sppkg"
+  }
+}

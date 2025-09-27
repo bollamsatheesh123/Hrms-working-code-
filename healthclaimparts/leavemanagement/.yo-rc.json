@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "leavemanagement",
+    "libraryId": "00cacb64-e937-4a2b-bdbb-89c5498a7e59",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "leavemanagement",
+    "solutionShortDescription": "leavemanagement description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "donut-chart-client-side-solution",
+    "id": "5e15ff4f-419a-4177-8708-f4f939be0c2d",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "donut-chart description"
+      },
+      "longDescription": {
+        "default": "donut-chart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "donut-chart Feature",
+        "description": "The feature that activates elements of the donut-chart solution.",
+        "id": "225db1a2-0195-4f50-99ee-a3c48dae5188",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/donut-chart.sppkg"
+  }
+}

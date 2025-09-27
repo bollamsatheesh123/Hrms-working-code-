@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "calenderpiechart-client-side-solution",
+    "id": "654342aa-92b6-4cc7-8434-0daeea496b27",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "calenderpiechart description"
+      },
+      "longDescription": {
+        "default": "calenderpiechart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "calenderpiechart Feature",
+        "description": "The feature that activates elements of the calenderpiechart solution.",
+        "id": "01e996b0-222a-4142-8b35-1388a5df82a8",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/calenderpiechart.sppkg"
+  }
+}

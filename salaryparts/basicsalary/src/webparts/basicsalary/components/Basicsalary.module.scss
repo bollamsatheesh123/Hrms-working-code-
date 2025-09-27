@@ -1,0 +1,324 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+// Basicsalary.module.scss
+// Modern payslip styles with animations & mouseover effects
+
+// variables
+:root {
+  --card-bg: linear-gradient(180deg, #ffffff 0%, #fbfbff 100%);
+  --accent: #0b84ff;
+  --accent-2: #22c1c3;
+  --muted: #6b7280;
+  --border: rgba(11, 132, 255, 0.12);
+  --glass: rgba(255,255,255,0.6);
+  --success: #16a34a;
+  --danger: #ef4444;
+  --shadow-1: 0 6px 18px rgba(16,24,40,0.08);
+  --shadow-2: 0 10px 30px rgba(11,132,255,0.06);
+  --radius: 14px;
+  --pad: 18px;
+  --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Entrance animations */
+@keyframes slipIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.995); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes floatCard {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+/* subtle shimmer for header */
+@keyframes shimmer {
+  0% { background-position: -200px 0; }
+  100% { background-position: 200px 0; }
+}
+
+/* Payslip card */
+.payslip {
+  font-family: var(--font-sans);
+  max-width: 720px;
+  margin: 20px auto;
+  padding: var(--pad);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+  box-shadow: var(--shadow-1);
+  border: 1px solid var(--border);
+  animation: slipIn 360ms ease-out both;
+  transition: transform 220ms ease, box-shadow 220ms ease;
+  position: relative;
+  overflow: hidden;
+  will-change: transform;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-2);
+  }
+
+  /* light floating effect (slow) */
+  &.float {
+    animation: slipIn 360ms ease-out both, floatCard 6s ease-in-out infinite;
+  }
+}
+/* wrapper for payslip + button */
+.wrapper {
+  position: relative;
+  max-width: 720px;
+  margin: auto;
+  padding-bottom: 60px; // space for button
+}
+
+/* repositioned download button */
+.downloadBtn {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  padding: 10px 16px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: background 180ms ease, transform 180ms ease;
+
+  &:hover {
+    background-color: #005a9e;
+    transform: translateY(-2px);
+  }
+
+  &:focus {
+    outline: 3px solid rgba(11,132,255,0.2);
+    outline-offset: 3px;
+  }
+}
+
+/* ensure button stacks below on small screens */
+@media (max-width: 520px) {
+  .downloadBtn {
+    position: static;
+    display: block;
+    margin: 20px auto 0 auto;
+  }
+
+  .wrapper {
+    padding-bottom: 20px;
+  }
+}
+
+
+.downloadBtn {
+  margin: 20px 0;
+  padding: 10px 16px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.downloadBtn:hover {
+  background-color: #005a9e;
+}
+
+/* header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed rgba(0,0,0,0.06);
+  color: #0f172a;
+  font-size: 1.25rem;
+  font-weight: 700;
+  position: relative;
+
+  // shimmering underline accent
+  &::after {
+    content: "";
+    height: 6px;
+    width: 140px;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, rgba(11,132,255,0.14), rgba(34,193,195,0.08));
+    filter: blur(6px);
+  }
+
+  .small-meta {
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+}
+
+/* details block */
+.details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 20px;
+  margin: 14px 0 18px 0;
+  color: #111827;
+  align-items: center;
+
+  p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #111827;
+
+    b { color: #0b1220; font-weight: 600; margin-right: 6px; }
+  }
+
+  // single column on small screens
+  @media (max-width: 520px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* tables */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 14px;
+  background: transparent;
+  overflow: hidden;
+  border-radius: 10px;
+
+  td {
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    border-bottom: 1px dashed rgba(15, 23, 42, 0.04);
+    vertical-align: middle;
+  }
+
+  tr:last-child td { border-bottom: none; }
+
+  /* subtle row hover reveal */
+  tr {
+    transition: background 180ms ease, transform 180ms ease;
+    cursor: default;
+
+    &:hover {
+      background: linear-gradient(90deg, rgba(11,132,255,0.02), rgba(34,193,195,0.01));
+      transform: translateX(6px);
+    }
+
+    td:first-child { color: var(--muted); font-weight: 600; }
+    td:last-child  { text-align: right; font-weight: 700; }
+  }
+}
+
+/* earnings & deductions headings */
+h3 {
+  margin: 12px 0 8px;
+  font-size: 1rem;
+  color: #0b1220;
+  display: inline-block;
+  position: relative;
+  padding-left: 10px;
+
+  &::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: var(--accent);
+    display: inline-block;
+    border-radius: 2px;
+    margin-right: 8px;
+    transform: translateY(-1px);
+  }
+}
+
+/* Net pay accent */
+.netPay {
+  margin-top: 12px;
+  text-align: right;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--success);
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, rgba(34,193,195,0.06), rgba(11,132,255,0.03));
+  box-shadow: 0 6px 20px rgba(34,193,195,0.06);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+
+  &:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(34,193,195,0.12);
+  }
+
+  &::before {
+    content: "Net Pay";
+    display: block;
+    font-size: 0.75rem;
+    color: var(--muted);
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+}
+
+/* small badge chips */
+.chips {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+
+  .chip {
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: rgba(11,132,255,0.06);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.8rem;
+    border: 1px solid rgba(11,132,255,0.06);
+    transition: transform 160ms ease;
+
+    &:hover { transform: translateY(-3px) scale(1.02); }
+  }
+}
+
+/* tiny animated number accent for earnings/deductions (CSS-only) */
+.amount {
+  display: inline-block;
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    right: -6px;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    background: linear-gradient(45deg, var(--accent), var(--accent-2));
+    border-radius: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    transition: opacity 220ms ease, right 220ms ease;
+  }
+  tr:hover &::after { opacity: 1; right: -2px; }
+}
+
+/* focus styles for keyboard accessibility */
+.payslip :focus {
+  outline: 3px solid rgba(11,132,255,0.12);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+/* responsive tweaks */
+@media (max-width: 420px) {
+  .payslip { padding: 12px; border-radius: 10px; }
+  .header { font-size: 1.05rem; }
+  .netPay { font-size: 1rem; padding: 8px 10px; }
+  .table td { padding: 8px 10px; }
+}

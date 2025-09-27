@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "h-rdata-client-side-solution",
+    "id": "e4030b60-9d67-4fae-b8d3-01960a7fa433",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "HRdata description"
+      },
+      "longDescription": {
+        "default": "HRdata description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "h-rdata Feature",
+        "description": "The feature that activates elements of the h-rdata solution.",
+        "id": "9feb2952-1671-43bc-892b-af49784dee32",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/h-rdata.sppkg"
+  }
+}

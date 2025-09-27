@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "notification",
+    "libraryId": "6a9ffaec-2f81-4d1c-baa2-07d3712d066f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "notification",
+    "solutionShortDescription": "notification description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

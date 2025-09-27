@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+  <CustomAction
+    Title="Listclaim"
+    RegistrationId="100"
+    RegistrationType="List"
+    Location="ClientSideExtension.ListViewCommandSet.CommandBar"
+    ClientSideComponentId="d7213ade-69b7-4c15-bbe7-eed06f304e5b"
+    ClientSideComponentProperties="{}">
+  </CustomAction>
+</Elements>

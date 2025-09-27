@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "leavemgnt-client-side-solution",
+    "id": "d243f3ae-1394-4269-91e1-b2a4479dbdf9",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "leavemgnt description"
+      },
+      "longDescription": {
+        "default": "leavemgnt description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "leavemgnt Feature",
+        "description": "The feature that activates elements of the leavemgnt solution.",
+        "id": "25da38a9-6947-498b-80e5-17dd8113f1d3",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/leavemgnt.sppkg"
+  }
+}

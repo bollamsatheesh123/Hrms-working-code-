@@ -1,0 +1,147 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+// .healthClaims {
+//   padding: 20px;
+//   background: #fff;
+//   border-radius: 8px;
+//   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+//   h2 {
+//     margin-bottom: 15px;
+//     font-size: 20px;
+//     font-weight: 600;
+//   }
+
+//   .claimTable {
+//     width: 100%;
+//     border-collapse: collapse;
+
+//     th,
+//     td {
+//       border: 1px solid #ddd;
+//       padding: 8px;
+//       text-align: left;
+//     }
+
+//     th {
+//       background: #f4f4f4;
+//       font-weight: bold;
+//     }
+
+//     tr:nth-child(even) {
+//       background: #fafafa;
+//     }
+//   }
+// }
+
+// correct code with view data in sharepoint
+
+.healthClaimSection {
+  padding: 20px;
+  background: linear-gradient(135deg, #f5f9ff, #eaf3ff);
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  animation: fadeSlide 0.6s ease-in-out;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.heading {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2a3f74;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.searchBar {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 14px;
+  border: 2px solid #cfd9e8;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.searchBar:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.4);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.claimTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.claimTable th,
+.claimTable td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e6ebf2;
+}
+
+.claimTable th {
+  background: #4a90e2;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.claimTable tr {
+  transition: background 0.3s, transform 0.2s;
+}
+
+.claimTable tr:hover {
+  background:grey;
+  transform: scale(1.01);
+}
+.claimTable tr:hover {
+  background: gray;  /* ✅ Green hover */
+  transform: scale(1.01);
+  color: white;  /* optional: makes text readable on green */
+}
+
+.status {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+}
+
+.submitted { background: #f0ad4e; }
+.approved { background: #28a745; }
+.rejected { background: #dc3545; }
+.pending { background: #6c757d; }
+
+.loader,
+.error,
+.noData {
+  text-align: center;
+  padding: 15px;
+  font-size: 15px;
+}
+
+.error { color: red; }
+.noData { color: #444; }
+
+
+.formButtons {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}

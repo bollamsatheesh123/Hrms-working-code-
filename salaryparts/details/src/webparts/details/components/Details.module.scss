@@ -1,0 +1,39 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+
+.detailsContainer {
+  padding: 16px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.marqueeWrapper {
+  overflow: hidden;
+  background-color: gainsboro;
+  color: black;
+  border-radius: 8px;
+  padding: 12px 20px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.marqueeWrapper:hover {
+  background-color: #005a9e;
+}
+
+.marqueeText {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scrollText 12s linear infinite;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+@keyframes scrollText {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

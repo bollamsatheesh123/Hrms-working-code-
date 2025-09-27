@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "listd",
+    "libraryId": "a82d41b7-8d15-4deb-9c87-5e394a821f70",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "listd",
+    "solutionShortDescription": "listd description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

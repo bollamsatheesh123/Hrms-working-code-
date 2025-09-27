@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "leavemgnt",
+    "libraryId": "d243f3ae-1394-4269-91e1-b2a4479dbdf9",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "leavemgnt",
+    "solutionShortDescription": "leavemgnt description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

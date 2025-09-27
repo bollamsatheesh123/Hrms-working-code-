@@ -1,0 +1,176 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.salary {
+  background: linear-gradient(135deg, #fdfbfb, #ebedee); // subtle gradient
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  max-width: 700px;   // increased size
+  margin: 40px auto;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeIn 0.8s ease-in-out;
+
+  &:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+  }
+
+  .header {
+  font-size: 26px;
+  font-weight: 700;
+  color: #004578;
+  margin-bottom: 25px;
+  text-align: center;
+  letter-spacing: 0.5px;
+  position: relative;
+  transition: all 0.3s ease;
+
+  &:hover {
+    color: #0078d4; // brighter blue
+    transform: scale(1.05); // zoom effect
+    text-shadow: 0 0 8px rgba(0, 120, 212, 0.6);
+  }
+
+  /* Underline animation */
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0);
+    width: 60%;
+    height: 3px;
+    background: linear-gradient(90deg, #004578, #0078d4);
+    border-radius: 3px;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+  }
+
+  &:hover::after {
+    transform: translateX(-50%) scaleX(1);
+  }
+}
+
+
+  .formRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+
+    label {
+      font-weight: 600;
+      color: #333;
+      flex: 1;
+    }
+
+    select,
+    input {
+      flex: 2;
+      padding: 10px 14px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      font-size: 15px;
+      outline: none;
+      transition: all 0.3s ease;
+
+      &:focus {
+        border-color: #0078d4;
+        box-shadow: 0 0 6px rgba(0, 120, 212, 0.3);
+      }
+    }
+  }
+
+  .actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    gap: 16px;
+  }
+
+  .fetchButton {
+    background: linear-gradient(135deg, #0078d4, #005a9e);
+    color: #fff;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: linear-gradient(135deg, #005a9e, #004578);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(0, 90, 158, 0.3);
+    }
+
+    &:active {
+      transform: scale(0.97);
+    }
+  }
+
+  .downloadButton {
+    background: linear-gradient(135deg, #107c10, #0b5a0b);
+    color: #fff;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: linear-gradient(135deg, #0b5a0b, #064b06);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(16, 124, 16, 0.3);
+    }
+
+    &:active {
+      transform: scale(0.97);
+    }
+
+    &:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+      box-shadow: none;
+      transform: none;
+    }
+  }
+
+  .error {
+    margin-top: 20px;
+    padding: 12px;
+    background: #fde7e9;
+    color: #a4262c;
+    border: 1px solid #f3b3b3;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+    animation: shake 0.4s ease;
+  }
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Shake animation for error */
+@keyframes shake {
+  0% { transform: translateX(-5px); }
+  25% { transform: translateX(5px); }
+  50% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+  100% { transform: translateX(0); }
+}

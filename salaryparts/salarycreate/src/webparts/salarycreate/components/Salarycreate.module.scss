@@ -1,0 +1,48 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.salaryContainer {
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.marquee {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  animation: scrollText 10s linear infinite;
+  font-size: 18px;
+  color: #0078d4;
+  background-color: #f3f3f3;
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+@keyframes scrollText {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.form input,
+.form select {
+  display: block;
+  margin-bottom: 10px;
+  padding: 8px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.form button {
+  padding: 10px 20px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  cursor: pointer;
+}

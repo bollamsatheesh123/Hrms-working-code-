@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "h-rdatamonthwiseslip-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/hRdatamonthwiseslip/HRdatamonthwiseslipWebPart.js",
+          "manifest": "./src/webparts/hRdatamonthwiseslip/HRdatamonthwiseslipWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HRdatamonthwiseslipWebPartStrings": "lib/webparts/hRdatamonthwiseslip/loc/{locale}.js"
+  }
+}

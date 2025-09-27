@@ -1,0 +1,161 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.hrdatamonthwiseslip {
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+
+  h2 {
+    color: #0078d4;
+    margin-bottom: 15px;
+  }
+
+  .loadButton {
+    padding: 8px 16px;
+    background-color: #0078d4;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: #005a9e;
+      transform: scale(1.05);
+    }
+  }
+
+
+
+
+.emptable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1000px; // forces horizontal scroll if table is too wide
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 14px;
+
+  th, td {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+    color: #333;
+    transition: all 0.3s ease;
+  }
+
+  th {
+    background-color: #f4f4f4;
+    font-weight: 600;
+    position: sticky; // sticky headers
+    top: 0;
+    z-index: 2;
+  }
+
+  tr:nth-child(even) {
+    background-color: rosybrown; // striped rows
+  }
+
+  tr:hover {
+    background-color: #e6f7ff; // hover highlight
+  }
+
+  td {
+    color: #555;
+  }
+
+  @media screen and (max-width: 768px) {
+    th, td {
+      font-size: 12px;
+      padding: 6px 8px;
+    }
+  }
+}
+
+
+
+  .searchInput {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px 14px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+    color: #333;
+
+    &:hover {
+      border-color: #0078d4;
+      background-color: #eef6fc;
+      box-shadow: 0 0 5px rgba(0, 120, 212, 0.3);
+    }
+
+    &:focus {
+      border-color: #005a9e;
+      outline: none;
+      background-color: #fff;
+      box-shadow: 0 0 8px rgba(0, 120, 212, 0.5);
+      transform: scale(1.02);
+    }
+
+    &::placeholder {
+      color: #999;
+      font-style: italic;
+    }
+  }
+
+
+.printButton {
+  margin-left: 10px;
+  padding: 6px 12px;
+  background-color: #2e86c1;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.printButton:hover {
+  background-color: #1b4f72;
+}
+
+
+  .tableWrapper {
+    max-height: 500px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 20px;
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1000px; // force horizontal scroll if table is wide
+
+      th, td {
+        padding: 8px 12px;
+        border: 1px solid #ddd;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      th {
+        background-color: #f4f4f4;
+        color: #333;
+        font-weight: 600;
+        position: sticky;
+        top: 0;
+        z-index: 2;
+      }
+
+      tr:nth-child(even) {
+        background-color: #fafafa;
+      }
+
+      tr:hover {
+        background-color: #e6f7ff;
+        transition: background-color 0.3s ease;
+      }
+    }
+  }
+}

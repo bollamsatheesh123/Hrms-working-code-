@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "newclaim-command-set": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/newclaim/NewclaimCommandSet.js",
+          "manifest": "./src/extensions/newclaim/NewclaimCommandSet.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "NewclaimCommandSetStrings": "lib/extensions/newclaim/loc/{locale}.js"
+  }
+}

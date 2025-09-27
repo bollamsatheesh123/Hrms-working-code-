@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "pieleaves",
+    "libraryId": "0e72b6a2-2ad8-47be-acdc-9934e3be3247",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "pieleaves",
+    "solutionShortDescription": "pieleaves description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

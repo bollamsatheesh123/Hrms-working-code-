@@ -1,0 +1,41 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.leavespiec {
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 450px;
+  margin: 0 auto;
+
+  h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+  }
+
+  .recharts-wrapper {
+    margin: 0 auto;
+  }
+
+  .recharts-default-legend {
+    margin-top: 10px !important;
+    text-align: center;
+
+    li {
+      font-size: 14px;
+      color: #555;
+    }
+  }
+
+  .recharts-tooltip-wrapper {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #333;
+  }
+}

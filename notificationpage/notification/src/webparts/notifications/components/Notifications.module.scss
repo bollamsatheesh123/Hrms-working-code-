@@ -1,0 +1,88 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.notifications {
+  padding: 1rem;
+  background-color: rosybrown;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #d6336c;   // strong pink/red for high priority
+  margin-bottom: 0.5rem;
+  text-align: center;
+  
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  position: relative;
+  cursor: pointer;
+  transition: color 0.3s ease;
+
+  &::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 0;
+    height: 3px;
+    background-color: #d6336c;
+    transition: width 0.3s ease, left 0.3s ease;
+    border-radius: 2px;
+  }
+
+  &:hover {
+    color: #a02a55;  // Slightly darker shade on hover
+
+    &::after {
+      width: 50%;
+      left: 25%;
+    }
+  }
+}
+
+.marqueeContainer {
+  background-color: #fff;
+  border: 1px solid #d6336c;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  overflow: hidden;
+
+  // Animation for container fade-in
+  animation: fadeIn 1s ease forwards;
+}
+
+.marqueeItem {
+  font-size: 1.1rem;
+  color: #333;
+  white-space: nowrap;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  cursor: default;
+
+  &:hover {
+    color: #d6336c;                 // Highlight text color on hover
+    background-color: #ffe6f0;      // Light pink background on hover
+    border-radius: 3px;
+    padding: 0 4px;
+  }
+}
+
+.noData {
+  font-size: 1.2rem;
+  text-align: center;
+  color: #777;
+  padding: 1rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

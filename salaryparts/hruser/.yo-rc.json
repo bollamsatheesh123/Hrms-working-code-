@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "hruser",
+    "libraryId": "fec11360-f74f-459d-96e2-07d650635c0f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "hruser",
+    "solutionShortDescription": "hruser description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

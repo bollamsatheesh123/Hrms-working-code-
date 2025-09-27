@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "h-rmaindatai-client-side-solution",
+    "id": "1c041b52-9c3a-4350-b52a-8f49c5c3886c",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "h-rmaindatai description"
+      },
+      "longDescription": {
+        "default": "h-rmaindatai description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "h-rmaindatai Feature",
+        "description": "The feature that activates elements of the h-rmaindatai solution.",
+        "id": "8825d876-3f9c-443a-a562-3d25bbe4b1f6",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/h-rmaindatai.sppkg"
+  }
+}

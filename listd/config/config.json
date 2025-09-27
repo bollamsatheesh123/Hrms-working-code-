@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "listd-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/listd/ListdWebPart.js",
+          "manifest": "./src/webparts/listd/ListdWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ListdWebPartStrings": "lib/webparts/listd/loc/{locale}.js"
+  }
+}

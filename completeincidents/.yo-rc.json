@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "completeincidents",
+    "libraryId": "51857dd9-e7e3-4400-9b7e-a78970ec10b0",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "completeincidents",
+    "solutionShortDescription": "completeincidents description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

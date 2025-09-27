@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "salarygenerate-client-side-solution",
+    "id": "bee36829-c4e1-4fd0-8098-5c4cac32d8c7",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "salarygenerate description"
+      },
+      "longDescription": {
+        "default": "salarygenerate description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "salarygenerate Feature",
+        "description": "The feature that activates elements of the salarygenerate solution.",
+        "id": "8fe85e58-c8da-4660-98cb-60b968f3f2c7",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/salarygenerate.sppkg"
+  }
+}

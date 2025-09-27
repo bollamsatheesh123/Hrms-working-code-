@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "newmonthchart",
+    "libraryId": "1a868d14-5c15-4f46-aea1-20b91facd4f5",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "newmonthchart",
+    "solutionShortDescription": "newmonthchart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

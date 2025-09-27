@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "h-rdatamonthwiseslips-client-side-solution",
+    "id": "707e5dea-a0ec-4dc8-a5b7-c64b167897d5",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "h-rdatamonthwiseslips description"
+      },
+      "longDescription": {
+        "default": "h-rdatamonthwiseslips description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "h-rdatamonthwiseslips Feature",
+        "description": "The feature that activates elements of the h-rdatamonthwiseslips solution.",
+        "id": "31dae11e-c277-472b-85ce-64d6417cba09",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/h-rdatamonthwiseslips.sppkg"
+  }
+}

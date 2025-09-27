@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://sf71.sharepoint.com/sites/govtsite/Lists/healthclaims/AllItems.aspx",
+      "customActions": {
+        "d7213ade-69b7-4c15-bbe7-eed06f304e5b": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "buttonLabel": "New Claim",
+            "redirectUrl": "https://sf71.sharepoint.com/sites/govtsite/Lists/healthclaims/NewForm.aspx",
+            "hoverText": "Click to create a new health claim"
+          }
+        }
+      }
+    },
+    "healthClaimTest": {
+      "pageUrl": "https://sf71.sharepoint.com/sites/govtsite/Lists/healthclaims/AllItems.aspx",
+      "customActions": {
+        "d7213ade-69b7-4c15-bbe7-eed06f304e5b": {
+          "location": "ClientSideExtension.ListViewCommandSet.CommandBar",
+          "properties": {
+            "buttonLabel": "New Claim",
+            "redirectUrl": "https://sf71.sharepoint.com/sites/govtsite/Lists/healthclaims/NewForm.aspx",
+            "hoverText": "Click to create a new health claim"
+          }
+        }
+      }
+    }
+  }
+}

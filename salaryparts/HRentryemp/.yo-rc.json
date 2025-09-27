@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "h-rentryemp",
+    "libraryId": "cc6fe90e-3514-4db0-a41d-537c89c4fcc1",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "h-rentryemp",
+    "solutionShortDescription": "h-rentryemp description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

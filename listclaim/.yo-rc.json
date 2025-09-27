@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "listclaim",
+    "libraryId": "d58de12d-8508-462e-aa9f-944776006fb5",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "listclaim",
+    "solutionShortDescription": "listclaim description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ListViewCommandSet"
+  }
+}

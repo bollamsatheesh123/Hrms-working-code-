@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "healthclaim-client-side-solution",
+    "id": "2f7c19b5-984c-4c2c-978d-15765a0344af",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "healthclaim description"
+      },
+      "longDescription": {
+        "default": "healthclaim description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "healthclaim Feature",
+        "description": "The feature that activates elements of the healthclaim solution.",
+        "id": "6653b6dd-dcd4-43ee-b25f-8b1f531df5f3",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/healthclaim.sppkg"
+  }
+}

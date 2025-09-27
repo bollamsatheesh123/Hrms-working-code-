@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "salarycreate-client-side-solution",
+    "id": "cb7e35c3-ead6-4008-b60c-84b61c34783d",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "salarycreate description"
+      },
+      "longDescription": {
+        "default": "salarycreate description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "salarycreate Feature",
+        "description": "The feature that activates elements of the salarycreate solution.",
+        "id": "f6a21a54-58c7-472b-a273-b9212f7a5f80",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/salarycreate.sppkg"
+  }
+}

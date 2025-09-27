@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "pieleaves-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/pieleaves/PieleavesWebPart.js",
+          "manifest": "./src/webparts/pieleaves/PieleavesWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PieleavesWebPartStrings": "lib/webparts/pieleaves/loc/{locale}.js"
+  }
+}

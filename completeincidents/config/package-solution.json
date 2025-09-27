@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "completeincidents-client-side-solution",
+    "id": "51857dd9-e7e3-4400-9b7e-a78970ec10b0",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "completeincidents description"
+      },
+      "longDescription": {
+        "default": "completeincidents description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "completeincidents Feature",
+        "description": "The feature that activates elements of the completeincidents solution.",
+        "id": "f35c7162-6ddf-4343-afc0-b395ed651ea7",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/completeincidents.sppkg"
+  }
+}

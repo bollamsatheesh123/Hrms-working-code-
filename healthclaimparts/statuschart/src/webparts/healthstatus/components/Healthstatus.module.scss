@@ -1,0 +1,222 @@
+// @import '~@fluentui/react/dist/sass/References.scss';
+
+// .healthstatus {
+//   padding: 20px;
+//   background: #ffffff;
+//   border-radius: 12px;
+//   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+//   transition: transform 0.3s ease, box-shadow 0.3s ease;
+//   animation: fadeIn 0.6s ease-out;
+// }
+
+// .healthstatus:hover {
+//   transform: translateY(-4px);
+//   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+// }
+
+// .error {
+//   color: #d32f2f;
+//   font-weight: 500;
+//   background-color: #fdecea;
+//   padding: 10px;
+//   border-radius: 8px;
+//   animation: shake 0.4s ease-in-out;
+// }
+
+// .chartContainer {
+//   height: 300px; /* Fixed height */
+//   max-width: 100%;
+//   overflow: hidden;
+//   position: relative;
+// }
+
+// canvas {
+//   height: 100% !important;
+//   width: 100% !important;
+// }
+
+
+// .managerMessage {
+//   font-size: 1.3rem;
+//   font-weight: 600;
+//   color: #000000;
+
+//   background: linear-gradient(90deg, #e8f5e9, #c8e6c9);
+//   padding: 14px 24px;
+//   border-radius: 10px;
+//   margin-bottom: 20px;
+//   text-align: center;
+//   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+//   transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+//   cursor: default;
+//   animation: fadeInUp 0.6s ease-out;
+// }
+
+// .managerMessage:hover {
+//   transform: scale(1.03);
+//   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+//   background: linear-gradient(90deg, #FFFFFF, #FFFFFF);
+
+//   color: #000000;
+
+// }
+
+// @keyframes fadeIn {
+//   from {
+//     opacity: 0;
+//     transform: translateY(10px);
+//   }
+//   to {
+//     opacity: 1;
+//     transform: translateY(0);
+//   }
+// }
+
+// @keyframes shake {
+//   0% { transform: translateX(0); }
+//   25% { transform: translateX(-4px); }
+//   50% { transform: translateX(4px); }
+//   75% { transform: translateX(-4px); }
+//   100% { transform: translateX(0); }
+// }
+
+// @keyframes fadeInUp {
+//   from {
+//     opacity: 0;
+//     transform: translateY(10px);
+//   }
+//   to {
+//     opacity: 1;
+//     transform: translateY(0);
+//   }
+// }
+
+
+
+@import '~@fluentui/react/dist/sass/References.scss';
+
+/* Wrapper for the entire web part */
+.webpartWrapper {
+  width: 100%;
+  max-width: 800px;
+  height: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  animation: slideIn 0.7s ease-out;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.webpartWrapper:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* Health status container */
+.healthstatus {
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.6s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.healthstatus:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Error message styling */
+.error {
+  color: #d32f2f;
+  font-weight: 500;
+  background-color: #fdecea;
+  padding: 10px;
+  border-radius: 8px;
+  animation: shake 0.4s ease-in-out;
+}
+
+/* Chart container */
+.chartContainer {
+  height: 400px;
+  max-width: 120%;
+  overflow: hidden;
+  position: relative;
+}
+
+canvas {
+  height: 100% !important;
+  width: 100% !important;
+  display: block;
+}
+
+/* Manager message styling */
+.managerMessage {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #000000;
+  background: linear-gradient(90deg, #e8f5e9, #c8e6c9);
+  padding: 14px 24px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  cursor: default;
+  animation: fadeInUp 0.6s ease-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.managerMessage:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: linear-gradient(90deg, #ffffff, #ffffff);
+  color: #000000;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); }
+  75% { transform: translateX(-4px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

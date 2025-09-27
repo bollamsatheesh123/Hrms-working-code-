@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "calenderpie-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/calenderpie/CalenderpieWebPart.js",
+          "manifest": "./src/webparts/calenderpie/CalenderpieWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CalenderpieWebPartStrings": "lib/webparts/calenderpie/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "basicsalary",
+    "libraryId": "d37c69b9-cfc4-420e-9938-dcdbd166bd16",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "basicsalary",
+    "solutionShortDescription": "basicsalary description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

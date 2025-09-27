@@ -1,0 +1,64 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.claimInputSection {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: 600;
+  color: #102a43;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #bcccdc;
+  transition: 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #486581;
+  outline: none;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 15px;
+  background-color: #486581;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #334e68;
+}
+
+.successMessage {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #d3f9d8;
+  border: 1px solid #38b000;
+  color: #2b7a0b;
+  border-radius: 6px;
+  font-weight: 600;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

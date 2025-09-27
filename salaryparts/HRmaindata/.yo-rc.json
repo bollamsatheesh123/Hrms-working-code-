@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "h-rmaindata",
+    "libraryId": "11db7393-c066-4952-bb44-46d2d616cbea",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "h-rmaindata",
+    "solutionShortDescription": "h-rmaindata description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

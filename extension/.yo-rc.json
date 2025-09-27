@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "extension",
+    "libraryId": "969acb49-08b0-45f1-954d-a702add5b977",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "extension",
+    "solutionShortDescription": "extension description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ListViewCommandSet"
+  }
+}

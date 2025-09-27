@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "healthclaiminput-client-side-solution",
+    "id": "d6228fea-26bd-4a91-ae4b-d3295702628e",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "healthclaiminput description"
+      },
+      "longDescription": {
+        "default": "healthclaiminput description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "healthclaiminput Feature",
+        "description": "The feature that activates elements of the healthclaiminput solution.",
+        "id": "e9f36c66-1e79-4e4e-b42e-dc20ad805029",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/healthclaiminput.sppkg"
+  }
+}

@@ -1,0 +1,52 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.gaugechart {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* align items at the top */
+  padding: 30px 20px 20px 20px; /* more top padding for title */
+  background: linear-gradient(135deg, #ffffff, #f0f4f8);
+  border-radius: 12px;
+  height: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease-in-out;
+
+  &:hover {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    transform: translateY(-2px);
+  }
+}
+
+.gaugechart h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 25px; /* space between title and chart */
+  color: #005a9e; 
+  text-align: center;
+}
+
+.gaugechart p {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 12px;
+  color: #333;
+}
+
+.gaugechart .recharts-wrapper {
+  margin: 0 auto;
+  animation: fadeIn 1s ease-out;
+  position: relative;
+}
+
+/* Fade-in animation for chart */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

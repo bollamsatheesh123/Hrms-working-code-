@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "newmonthchart-client-side-solution",
+    "id": "1a868d14-5c15-4f46-aea1-20b91facd4f5",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "newmonthchart description"
+      },
+      "longDescription": {
+        "default": "newmonthchart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "newmonthchart Feature",
+        "description": "The feature that activates elements of the newmonthchart solution.",
+        "id": "f182db5c-de88-44a8-bff8-19940b43142a",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/newmonthchart.sppkg"
+  }
+}

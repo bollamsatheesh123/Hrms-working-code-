@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "generatesalarys-client-side-solution",
+    "id": "e72d7c2a-bf6e-488e-9edb-86bbbd5d95ea",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "generatesalarys description"
+      },
+      "longDescription": {
+        "default": "generatesalarys description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "generatesalarys Feature",
+        "description": "The feature that activates elements of the generatesalarys solution.",
+        "id": "bbcefb0b-cb7b-48a4-a9f6-e5faf1f149ae",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/generatesalarys.sppkg"
+  }
+}

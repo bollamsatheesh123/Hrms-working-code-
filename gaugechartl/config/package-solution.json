@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "gaugechartl-client-side-solution",
+    "id": "0801badf-dc68-4245-be32-587345391501",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "gaugechartl description"
+      },
+      "longDescription": {
+        "default": "gaugechartl description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "gaugechartl Feature",
+        "description": "The feature that activates elements of the gaugechartl solution.",
+        "id": "409a1592-2660-4b89-8c29-0a201c4a96ce",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/gaugechartl.sppkg"
+  }
+}

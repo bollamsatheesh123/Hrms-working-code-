@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "salarygenerate",
+    "libraryId": "bee36829-c4e1-4fd0-8098-5c4cac32d8c7",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "salarygenerate",
+    "solutionShortDescription": "salarygenerate description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

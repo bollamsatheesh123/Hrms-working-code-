@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "h-rmaidatai-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/hRmaidatai/HRmaidataiWebPart.js",
+          "manifest": "./src/webparts/hRmaidatai/HRmaidataiWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HRmaidataiWebPartStrings": "lib/webparts/hRmaidatai/loc/{locale}.js"
+  }
+}

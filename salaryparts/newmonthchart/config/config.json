@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "newmonthchart-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/newmonthchart/NewmonthchartWebPart.js",
+          "manifest": "./src/webparts/newmonthchart/NewmonthchartWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "NewmonthchartWebPartStrings": "lib/webparts/newmonthchart/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

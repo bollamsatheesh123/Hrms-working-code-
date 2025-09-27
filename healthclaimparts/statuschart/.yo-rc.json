@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "statuschart",
+    "libraryId": "a82bfb4a-5f40-45d1-9141-83e49157f3a4",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "statuschart",
+    "solutionShortDescription": "statuschart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

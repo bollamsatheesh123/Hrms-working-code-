@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "claiminput",
+    "libraryId": "35477885-5f2d-4172-91de-01ce58645840",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "claiminput",
+    "solutionShortDescription": "claiminput description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

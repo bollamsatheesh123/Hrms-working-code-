@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "notifications-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/notifications/NotificationsWebPart.js",
+          "manifest": "./src/webparts/notifications/NotificationsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "NotificationsWebPartStrings": "lib/webparts/notifications/loc/{locale}.js"
+  }
+}

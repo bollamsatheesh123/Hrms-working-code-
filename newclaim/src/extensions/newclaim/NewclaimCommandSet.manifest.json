@@ -1,0 +1,17 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/command-set-extension-manifest.schema.json",
+  "id": "f090d4df-7372-42e0-934a-d5f35cb94692",
+  "alias": "NewclaimCommandSet",
+  "componentType": "Extension",
+  "extensionType": "ListViewCommandSet",
+  "version": "1.0.0",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "items": {
+    "New": {
+      "title": { "default": "New" },
+      "iconImageUrl": "",
+      "type": "command"
+    }
+  }
+}

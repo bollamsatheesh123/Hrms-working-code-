@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-component-manifest.schema.json",
+  "id": "f47a9f1d-1dcd-491c-818d-6f2f872f57ec",
+  "alias": "LeavespiecWebPart",
+  "componentType": "WebPart",
+  "version": "1.0.0",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart","TeamsPersonalApp","TeamsTab","SharePointFullPage"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "Leaves Pie Chart" },
+    "description": { "default": "Displays leaves pie chart" },
+    "officeFabricIconFontName": "PieDouble",
+    "properties": { "description": "Leaves Pie Chart" }
+  }]
+}

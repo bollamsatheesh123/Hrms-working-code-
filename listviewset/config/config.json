@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "newclaim-command-set": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/newclaim/NewclaimCommandSet.js",
+          "manifest": "./src/extensions/newclaim/NewclaimCommandSet.manifest.json"
+        }
+      ]
+    },
+    "listviewset-command-set": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/listviewset/ListviewsetCommandSet.js",
+          "manifest": "./src/extensions/listviewset/ListviewsetCommandSet.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "NewclaimCommandSetStrings": "lib/extensions/newclaim/loc/{locale}.js",
+    "ListviewsetCommandSetStrings": "lib/extensions/listviewset/loc/{locale}.js"
+  }
+}

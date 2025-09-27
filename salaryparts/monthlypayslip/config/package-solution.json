@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "monthlypayslip-client-side-solution",
+    "id": "36292b52-dff5-4e60-88a8-14df64a80061",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "monthlypayslip description"
+      },
+      "longDescription": {
+        "default": "monthlypayslip description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "monthlypayslip Feature",
+        "description": "The feature that activates elements of the monthlypayslip solution.",
+        "id": "ca484d8c-c4dc-4b86-97b7-c67c277f2e9c",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/monthlypayslip.sppkg"
+  }
+}

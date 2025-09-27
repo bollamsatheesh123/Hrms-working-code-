@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "listclaim-command-set": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/listclaim/ListclaimCommandSet.js",
+          "manifest": "./src/extensions/listclaim/ListclaimCommandSet.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ListclaimCommandSetStrings": "lib/extensions/listclaim/loc/{locale}.js"
+  }
+}

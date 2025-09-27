@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "newmonthpayslip",
+    "libraryId": "e103d05d-01b6-42b7-8cf3-631f34ba3a19",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "newmonthpayslip",
+    "solutionShortDescription": "newmonthpayslip description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
