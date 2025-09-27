@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "govtnews-client-side-solution",
+    "id": "975ffc00-3f9f-4ad6-852a-46ff350cf830",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "govtnews description"
+      },
+      "longDescription": {
+        "default": "govtnews description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "govtnews Feature",
+        "description": "The feature that activates elements of the govtnews solution.",
+        "id": "c9738541-96aa-40eb-90ae-0ddc51461397",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/govtnews.sppkg"
+  }
+}

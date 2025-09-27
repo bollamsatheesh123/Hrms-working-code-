@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "adaptivecode-client-side-solution",
+    "id": "533f9904-644d-4f5f-9b21-0746d147da41",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "adaptivecode description"
+      },
+      "longDescription": {
+        "default": "adaptivecode description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "adaptivecode Feature",
+        "description": "The feature that activates elements of the adaptivecode solution.",
+        "id": "f4feed66-67dc-4b6e-8ea5-da8179834386",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/adaptivecode.sppkg"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "imagegalary-client-side-solution",
+    "id": "fc9d8c97-5434-4758-a88b-4cccd88e6695",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "imagegalary description"
+      },
+      "longDescription": {
+        "default": "imagegalary description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "imagegalary Feature",
+        "description": "The feature that activates elements of the imagegalary solution.",
+        "id": "1d333c1e-97ff-49a8-a206-d269c4cd0175",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/imagegalary.sppkg"
+  }
+}

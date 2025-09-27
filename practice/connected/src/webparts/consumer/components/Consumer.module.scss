@@ -1,0 +1,26 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+.consumer {
+  background-color: #f3f2f1;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 16px;
+  max-width: 400px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.consumer h3 {
+  margin-top: 0;
+  color: #004578;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.consumer p {
+  font-size: 14px;
+  color: #333;
+  margin: 8px 0;
+}
+
+.consumer strong {
+  color: #0078d4; /* SharePoint/Fluent UI blue */
+}

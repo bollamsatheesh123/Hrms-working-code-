@@ -1,0 +1,320 @@
+
+
+
+// @import '~@fluentui/react/dist/sass/References.scss';
+
+// // Card container to hold all cards
+// .cardContainer {
+//   display: flex;
+//   flex-wrap: wrap;
+//   gap: 1rem;
+//   justify-content: space-between;
+//   opacity: 0;
+//   animation: fadeIn 1s forwards; /* Fade-in effect for the whole container */
+//   animation-delay: 0.5s; /* Delay the animation */
+// }
+
+// /* Shake animation: This will make the card shake like a water bubble */
+// .card {
+//   flex: 1 1 calc(33.333% - 1rem);
+//   padding: 1rem;
+//   border-radius: 8px;
+//   color: white;
+//   text-align: center;
+//   font-weight: bold;
+//   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+//   transition: transform 0.3s ease, box-shadow 0.3s ease;
+//   opacity: 0;
+//   animation: fadeInCard 1s forwards; /* Card fade-in effect */
+// }
+
+// /* Status-specific colors */
+// .openRequest {
+//   background-color: #0078d4; // Blue
+// }
+
+// .onholdRequest {
+//   background-color: #ff8c00; // Orange
+// }
+
+// .closedRequest {
+//   background-color: #107c10; // Green
+// }
+
+// .onholdTask {
+//   background-color: #605e5c; // Gray
+// }
+
+// .pendingTask {
+//   background-color: #b4009e; // Purple
+// }
+
+// .closedTask {
+//   background-color: #a4262c; // Red
+// }
+
+// /* Hover effect: Shake the card like a water bubble */
+// .card:hover {
+//   animation: shake 0.5s ease-in-out; /* Apply the shake animation on hover */
+// }
+
+// /* Shake effect (water bubble-like) */
+// @keyframes shake {
+//   0% {
+//     transform: translateX(0);
+//   }
+//   25% {
+//     transform: translateX(-8px); /* Move to the left */
+//   }
+//   50% {
+//     transform: translateX(8px); /* Move to the right */
+//   }
+//   75% {
+//     transform: translateX(-8px); /* Move to the left */
+//   }
+//   100% {
+//     transform: translateX(0); /* Return to the original position */
+//   }
+// }
+
+// /* Fade-in effect for each card */
+// @keyframes fadeInCard {
+//   from {
+//     opacity: 0;
+//     transform: translateY(20px); /* Start from below */
+//   }
+//   to {
+//     opacity: 1;
+//     transform: translateY(0);
+//   }
+// }
+
+// /* Fade-in effect for the card container */
+// @keyframes fadeIn {
+//   from {
+//     opacity: 0;
+//   }
+//   to {
+//     opacity: 1;
+//   }
+// }
+
+// @media (max-width: 768px) {
+//   .card {
+//     flex: 1 1 100%; /* Stack cards on small screens */
+//   }
+// }
+
+//correct code
+
+// @import '~@fluentui/react/dist/sass/References.scss';
+
+// // Card container to hold all cards
+// .cardContainer {
+//   display: flex;
+//   flex-wrap: wrap;
+//   gap: 1rem;
+//   justify-content: space-between;
+//   opacity: 0;
+//   animation: fadeIn 1s forwards; /* Fade-in effect for the whole container */
+//   animation-delay: 0.5s; /* Delay the animation */
+// }
+
+// /* Card Styles */
+// .card {
+//   flex: 1 1 calc(33.333% - 1rem);
+//   padding: 1rem;
+//   border-radius: 8px;
+//   color: white;
+//   text-align: center;
+//   font-weight: bold;
+//   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+//   transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease; /* Transition for background color */
+//   opacity: 0;
+//   animation: fadeInCard 1s forwards; /* Card fade-in effect */
+// }
+
+// /* Default background colors for different statuses */
+// .openRequest {
+//   background-color: #0078d4; /* Blue */
+// }
+
+// .onholdRequest {
+//   background-color: #ff8c00; /* Orange */
+// }
+
+// .closedRequest {
+//   background-color: #107c10; /* Green */
+// }
+
+// .onholdTask {
+//   background-color: #605e5c; /* Gray */
+// }
+
+// .pendingTask {
+//   background-color: #b4009e; /* Purple */
+// }
+
+// .closedTask {
+//   background-color: #a4262c; /* Red */
+// }
+
+// /* Hover effect: Change color to orange */
+// .card:hover {
+//   background-color: #ff8c00; /* Change background color to orange on hover */
+//   animation: shake 0.5s ease-in-out; /* Apply the shake animation on hover */
+// }
+
+// /* Shake effect (water bubble-like) */
+// @keyframes shake {
+//   0% {
+//     transform: translateX(0);
+//   }
+//   25% {
+//     transform: translateX(-8px); /* Move to the left */
+//   }
+//   50% {
+//     transform: translateX(8px); /* Move to the right */
+//   }
+//   75% {
+//     transform: translateX(-8px); /* Move to the left */
+//   }
+//   100% {
+//     transform: translateX(0); /* Return to the original position */
+//   }
+// }
+
+// /* Fade-in effect for each card */
+// @keyframes fadeInCard {
+//   from {
+//     opacity: 0;
+//     transform: translateY(20px); /* Start from below */
+//   }
+//   to {
+//     opacity: 1;
+//     transform: translateY(0);
+//   }
+// }
+
+// /* Fade-in effect for the card container */
+// @keyframes fadeIn {
+//   from {
+//     opacity: 0;
+//   }
+//   to {
+//     opacity: 1;
+//   }
+// }
+
+// @media (max-width: 768px) {
+//   .card {
+//     flex: 1 1 100%; /* Stack cards on small screens */
+//   }
+// }
+
+@import '~@fluentui/react/dist/sass/References.scss';
+
+// Card container to hold all cards
+.cardContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  opacity: 0;
+  animation: fadeIn 1s forwards; /* Fade-in effect for the whole container */
+  animation-delay: 0.5s; /* Delay the animation */
+}
+
+/* Card Styles */
+.card {
+  flex: 1 1 calc(33.333% - 1rem);
+  padding: 1rem;
+  border-radius: 8px;
+  color: white; /* Set text color to white by default */
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease; /* Transition for background color and text color */
+  opacity: 1; /* Ensure opacity is 1 by default */
+  animation: fadeInCard 1s forwards; /* Card fade-in effect */
+}
+
+/* Default background colors for different statuses */
+.openRequest {
+  background-color: #0078d4; /* Blue */
+}
+
+.onholdRequest {
+  background-color: #ff8c00; /* Orange */
+}
+
+.closedRequest {
+  background-color: #107c10; /* Green */
+}
+
+.onholdTask {
+  background-color: #605e5c; /* Gray */
+}
+
+.pendingTask {
+  background-color: #b4009e; /* Purple */
+}
+
+.closedTask {
+  background-color: #a4262c; /* Red */
+}
+
+/* Hover effect: Change background to orange and text to white */
+.card:hover {
+  background-color: red; /* Change background color to orange on hover */
+  color: white; /* Ensure text color turns white */
+  animation: shake 0.5s ease-in-out; /* Apply the shake animation on hover */
+}
+
+/* Shake effect (water bubble-like) */
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-8px); /* Move to the left */
+  }
+  50% {
+    transform: translateX(8px); /* Move to the right */
+  }
+  75% {
+    transform: translateX(-8px); /* Move to the left */
+  }
+  100% {
+    transform: translateX(0); /* Return to the original position */
+  }
+}
+
+/* Fade-in effect for each card */
+@keyframes fadeInCard {
+  from {
+    opacity: 0;
+    transform: translateY(20px); /* Start from below */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Fade-in effect for the card container */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    flex: 1 1 100%; /* Stack cards on small screens */
+  }
+}
+

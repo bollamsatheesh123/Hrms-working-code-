@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "statusbar-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/statusbar/StatusbarWebPart.js",
+          "manifest": "./src/webparts/statusbar/StatusbarWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "StatusbarWebPartStrings": "lib/webparts/statusbar/loc/{locale}.js"
+  }
+}

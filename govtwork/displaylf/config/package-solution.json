@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "displaylf-client-side-solution",
+    "id": "b195f7b3-1fdf-476f-b5b8-c49a4f9388bd",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "displaylf description"
+      },
+      "longDescription": {
+        "default": "displaylf description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "displaylf Feature",
+        "description": "The feature that activates elements of the displaylf solution.",
+        "id": "f5cd7e02-90b9-497b-bb5c-c89f0d382056",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/displaylf.sppkg"
+  }
+}

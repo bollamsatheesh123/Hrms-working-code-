@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "ceoanounce-client-side-solution",
+    "id": "c6d14491-5210-4a75-84b9-460345985567",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "ceoanounce description"
+      },
+      "longDescription": {
+        "default": "ceoanounce description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "ceoanounce Feature",
+        "description": "The feature that activates elements of the ceoanounce solution.",
+        "id": "be20e493-7f09-44e4-9692-499bddc1f798",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/ceoanounce.sppkg"
+  }
+}

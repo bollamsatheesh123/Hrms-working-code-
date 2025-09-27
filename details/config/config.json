@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "udetails-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/udetails/UdetailsWebPart.js",
+          "manifest": "./src/webparts/udetails/UdetailsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "UdetailsWebPartStrings": "lib/webparts/udetails/loc/{locale}.js"
+  }
+}

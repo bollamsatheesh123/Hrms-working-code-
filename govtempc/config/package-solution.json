@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "govtempc-client-side-solution",
+    "id": "b2a3c7ab-41ae-43eb-8453-8f1749f4db24",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "govtempc description"
+      },
+      "longDescription": {
+        "default": "govtempc description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "govtempc Feature",
+        "description": "The feature that activates elements of the govtempc solution.",
+        "id": "9d446ca1-d1da-43c8-8e93-76a12e1b694b",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/govtempc.sppkg"
+  }
+}

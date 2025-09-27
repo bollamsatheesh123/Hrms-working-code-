@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <ClientSideComponentInstance
+        Title="Appcustom"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ComponentId="0fa853f5-d22e-4008-8c5b-4345e6d331f9"
+        Properties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </ClientSideComponentInstance>
+</Elements>

@@ -1,0 +1,23 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.ldatasection {
+  padding: 15px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.leaveTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leaveTable th,
+.leaveTable td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+.leaveTable th {
+  background-color: #f3f2f1;
+  font-weight: 600;
+}

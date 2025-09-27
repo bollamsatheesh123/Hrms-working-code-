@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "aprtcon-client-side-solution",
+    "id": "d799fb53-7f7a-4dd2-971e-ed40cf5a653f",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "aprtcon description"
+      },
+      "longDescription": {
+        "default": "aprtcon description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "aprtcon Feature",
+        "description": "The feature that activates elements of the aprtcon solution.",
+        "id": "85bf2006-a84d-4b2b-8c93-b6eb0ad4c759",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/aprtcon.sppkg"
+  }
+}

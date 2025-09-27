@@ -1,0 +1,29 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.getpro {
+  background: orange;
+  padding: 20px;
+  border-radius: 6px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcomeImage {
+  width: 100%;
+  max-width: 420px;
+}
+
+.links {
+  a {
+    text-decoration: none;
+    color: "[theme:link, default:#03787c]";
+
+    &:hover {
+      text-decoration: underline;
+      color: "[theme:linkHovered, default:#014446]";
+    }
+  }
+}

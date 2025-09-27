@@ -1,0 +1,44 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+
+.getprofile {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  font-family: "Segoe UI", sans-serif;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+  h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+
+    li {
+      margin-bottom: 10px;
+      font-size: 16px;
+      line-height: 1.4;
+
+      strong {
+        color: #555;
+        margin-right: 5px;
+      }
+    }
+  }
+
+  // Optional: loading or error text
+  .loading, .error {
+    color: #666;
+    font-size: 16px;
+  }
+
+  .error {
+    color: #d8000c;
+  }
+}

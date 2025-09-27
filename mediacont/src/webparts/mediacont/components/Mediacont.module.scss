@@ -1,0 +1,73 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.mediacont {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
+}
+
+.mediaCard h2 {
+  margin-bottom: 0.5em;
+}
+
+.mediaCard p {
+  margin: 0.3em 0;
+}
+
+.mediaContent {
+  position: relative;
+  min-height: 315px;
+  background-color: #000;
+  margin-bottom: 1em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.playButton {
+  font-size: 3rem;
+  color: white;
+  background: rgba(0,0,0,0.7);
+  border: none;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(255,255,255,0.7);
+  transition: background-color 0.3s ease;
+}
+
+.playButton:hover {
+  background: rgba(0,0,0,0.9);
+}
+
+.navButtons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.navButtons button {
+  background-color: #0078d4;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  min-width: 100px;
+  transition: background-color 0.3s ease;
+}
+
+.navButtons button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.navButtons button:hover:not(:disabled) {
+  background-color: #005a9e;
+}
+

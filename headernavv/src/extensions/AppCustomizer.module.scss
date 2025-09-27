@@ -1,0 +1,60 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.app {
+  .topNav, .bottomNav {
+    background-color: cadetblue;
+    padding: 12px 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  .bottomNav {
+    background-color: cadetblue;
+  }
+
+  .navList {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+  }
+
+  .navItem a {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 50px;
+    background-color:gold;
+    color: green;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+
+    // Ensure inline-block for animation
+    &:hover {
+      animation: leftRightShake 0.6s ease-in-out;
+      background-color: orange;
+      color: grey;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    }
+  }
+
+  // Custom tab widths (optional)
+  .navItem:nth-child(1) a { width: 140px; text-align: center; }
+  .navItem:nth-child(2) a { width: 120px; text-align: center; }
+  .navItem:nth-child(3) a { width: 160px; text-align: center; }
+  .navItem:nth-child(4) a { width: 150px; text-align: center; }
+
+  @keyframes leftRightShake {
+    0%   { transform: translateX(0); }
+    15%  { transform: translateX(-8px); }
+    30%  { transform: translateX(8px); }
+    45%  { transform: translateX(-6px); }
+    60%  { transform: translateX(6px); }
+    75%  { transform: translateX(-4px); }
+    90%  { transform: translateX(4px); }
+    100% { transform: translateX(0); }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "securityy-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/securityy/SecurityyWebPart.js",
+          "manifest": "./src/webparts/securityy/SecurityyWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SecurityyWebPartStrings": "lib/webparts/securityy/loc/{locale}.js"
+  }
+}

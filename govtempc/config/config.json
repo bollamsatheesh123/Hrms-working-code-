@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "empgovtc-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/empgovtc/EmpgovtcWebPart.js",
+          "manifest": "./src/webparts/empgovtc/EmpgovtcWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "EmpgovtcWebPartStrings": "lib/webparts/empgovtc/loc/{locale}.js"
+  }
+}

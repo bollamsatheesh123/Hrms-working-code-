@@ -1,0 +1,37 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Enter User Details",
+      "weight": "Bolder",
+      "size": "Medium"
+    },
+    {
+      "type": "Input.Text",
+      "id": "title",
+      "placeholder": "Enter Title",
+      "label": "Title"
+    },
+    {
+      "type": "Input.Text",
+      "id": "name",
+      "placeholder": "Enter Name",
+      "label": "Name"
+    },
+    {
+      "type": "Input.Text",
+      "id": "email",
+      "placeholder": "Enter Email",
+      "label": "Email"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Submit"
+    }
+  ]
+}

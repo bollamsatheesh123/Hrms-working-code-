@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "feedbacklist-client-side-solution",
+    "id": "9323a646-8f54-4d34-8d08-06b7eb9c0afb",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "feedbacklist description"
+      },
+      "longDescription": {
+        "default": "feedbacklist description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "feedbacklist Feature",
+        "description": "The feature that activates elements of the feedbacklist solution.",
+        "id": "7ad288ae-31ec-4902-bbcd-7e6ecdcc6c8c",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/feedbacklist.sppkg"
+  }
+}

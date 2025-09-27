@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "purvabar-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/purvabar/PurvabarWebPart.js",
+          "manifest": "./src/webparts/purvabar/PurvabarWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PurvabarWebPartStrings": "lib/webparts/purvabar/loc/{locale}.js"
+  }
+}

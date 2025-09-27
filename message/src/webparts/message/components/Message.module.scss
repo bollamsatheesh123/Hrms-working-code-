@@ -1,0 +1,26 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.messageContainer {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  color: #0078d4;
+  text-align: center;
+  padding: 20px;
+  background-color: #ffcc00;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.message {
+  font-size: 22px;
+  font-weight: bold;
+  color: black;
+}
+
+.loading {
+  color: #ffcc00;
+  font-style: italic;
+}

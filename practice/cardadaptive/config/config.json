@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "adaptive-adaptive-card-extension": {
+      "components": [
+        {
+          "entrypoint": "./lib/adaptiveCardExtensions/adaptive/AdaptiveAdaptiveCardExtension.js",
+          "manifest": "./src/adaptiveCardExtensions/adaptive/AdaptiveAdaptiveCardExtension.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "AdaptiveAdaptiveCardExtensionStrings": "lib/adaptiveCardExtensions/adaptive/loc/{locale}.js"
+  }
+}

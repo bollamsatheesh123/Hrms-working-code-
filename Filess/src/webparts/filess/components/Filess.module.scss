@@ -1,0 +1,209 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.filess {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  background: coral;
+  border-radius: 8px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+h2 {
+  text-align: center;
+  background-color: cadetblue;
+  height: 30px;
+  color: #005a9e;
+  margin-bottom: 25px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  animation: blinkText 1.5s linear infinite;
+
+  &:hover {
+    animation-play-state: paused; /* pause blinking on hover */
+    background-color: antiquewhite;
+    box-shadow: 0 6px 14px rgba(0, 90, 158, 0.5);
+  }
+
+  &:active {
+    box-shadow: 0 4px 10px rgba(0, 120, 212, 0.3);
+  }
+}
+
+@keyframes blinkText {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+
+
+  .form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 30px;
+
+    input, select {
+      padding: 10px 12px;
+      border: 2px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+
+      &:focus {
+        border-color: #0078d4;
+        box-shadow: 0 0 6px #0078d4aa;
+        outline: none;
+        background-color: #e6f0fb;
+      }
+
+      // Mouse over effect on inputs/select
+      &:hover:not(:focus) {
+        border-color: #005a9e;
+        background-color: darksalmon;
+        cursor: text;
+      }
+    }
+
+    input[type='number'] {
+      max-width: 80px;
+    }
+
+    select {
+      max-width: 160px;
+      cursor: pointer;
+
+      &:hover:not(:focus) {
+        background-color: #f0f7ff;
+      }
+    }
+
+    button {
+      background-color: #0078d4;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 20px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,120,212,0.3);
+
+      &:hover {
+        background-color: #005a9e;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 14px rgba(0,90,158,0.5);
+      }
+
+      &:active {
+        transform: translateY(0);
+        box-shadow: 0 4px 10px rgba(0,120,212,0.3);
+      }
+    }
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    animation: fadeInTable 0.6s ease forwards;
+
+    thead {
+      background-color: #0078d4;
+      color: white;
+
+      th {
+        padding: 12px 15px;
+        font-weight: 600;
+        text-align: left;
+        letter-spacing: 0.8px;
+        transition: background-color 0.3s ease, color 0.3s ease;
+
+        &:hover {
+          background-color: #005a9e;
+          color: burlywood;
+          cursor: pointer;
+        }
+      }
+    }
+
+    tbody {
+      tr {
+        border-bottom: 1px solid #eee;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: darkgoldenrod;
+        }
+
+        td {
+          padding: 12px 15px;
+          color: #333;
+          font-size: 0.95rem;
+          transition: background-color 0.25s ease, color 0.25s ease, font-weight 0.25s ease;
+
+          // Mouse over effect on individual cells
+          &:hover {
+            background-color: darkgoldenrod;
+            color: #003d66;
+            font-weight: 600;
+            cursor: default;
+          }
+
+          button {
+            background-color: #e81123;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            margin-right: 6px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.25s ease, transform 0.2s ease;
+
+            &:hover {
+              background-color: #a80000;
+              transform: scale(1.05);
+            }
+
+            &:active {
+              transform: scale(1);
+            }
+          }
+
+          button:first-child {
+            background-color: #107c10; /* green edit */
+            margin-right: 8px;
+
+            &:hover {
+              background-color: #0b600b;
+              transform: scale(1.05);
+            }
+
+            &:active {
+              transform: scale(1);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes fadeInTable {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "barpurva-client-side-solution",
+    "id": "cc0e6e69-b7af-4fad-a380-b0e8f2161449",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "barpurva description"
+      },
+      "longDescription": {
+        "default": "barpurva description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "barpurva Feature",
+        "description": "The feature that activates elements of the barpurva solution.",
+        "id": "6bd44a3b-f3ab-4325-b62d-222accf8b0d3",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/barpurva.sppkg"
+  }
+}

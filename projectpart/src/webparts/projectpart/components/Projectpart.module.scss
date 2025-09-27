@@ -1,0 +1,84 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+
+.container {
+  display: flex;
+  align-items: flex-start;
+  padding: 4px;
+  background-color: #f4f4f4;
+  min-height: 50px;
+  height: 50px;
+}
+
+.iconSection {
+  position: relative;
+  margin-right: 2px;
+  margin-top: 10px;
+}
+
+.dropdownIcon {
+  font-size: 18px;
+  padding: 2px 4px;
+  background-color: white;
+  color: black;
+  border: 1px solid #0078d4;
+  box-sizing: border-box;      /* Include border in size */
+  background-color: cadetblue; /* Optional: background to match icon */
+  border-radius: 2px;
+  cursor: pointer;
+  height: 30px;              // Increased height
+  width: 40px;               // Increased width
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  min-width: 150px;
+  z-index: 10;
+}
+
+.dropdownMenu div {
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.dropdownMenu div:hover {
+  background-color: #eaeaea;
+}
+
+.verticalMenu {
+  display: flex;
+  flex-direction: row;
+  gap: 1px;
+  margin-top: 8px;
+  flex-wrap: wrap; // Optional: for responsive wrapping
+}
+
+.verticalMenu div {
+  width: 90px;           /* smaller width */
+  height: 32px;          /* smaller height */
+  line-height: 32px;     /* vertically center text */
+  background-color: #0078d4;
+  color: white;
+  text-align: center;
+  //border-radius: 999px;
+  border-radius: 4px; 
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  font-weight: 500;
+  user-select: none;
+  font-size: 13px;       /* smaller font */
+  padding: 0 10px;       /* optional horizontal padding */
+}
+
+
+.verticalMenu div:hover {
+  background-color:green; // Darker blue on hover
+  transform: scale(1.05);    // Slight zoom effect
+}

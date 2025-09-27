@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "eopinion-client-side-solution",
+    "id": "1a8f0fd2-c48c-444f-a74d-c0f8c8ab1d8f",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "eopinion description"
+      },
+      "longDescription": {
+        "default": "eopinion description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "eopinion Feature",
+        "description": "The feature that activates elements of the eopinion solution.",
+        "id": "4f40f20b-92f0-4a34-847e-4a3ae5f05a16",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/eopinion.sppkg"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "displaylf-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/displaylf/DisplaylfWebPart.js",
+          "manifest": "./src/webparts/displaylf/DisplaylfWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DisplaylfWebPartStrings": "lib/webparts/displaylf/loc/{locale}.js"
+  }
+}

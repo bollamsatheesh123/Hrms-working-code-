@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "justed-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/justed/JustedWebPart.js",
+          "manifest": "./src/webparts/justed/JustedWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "JustedWebPartStrings": "lib/webparts/justed/loc/{locale}.js"
+  }
+}

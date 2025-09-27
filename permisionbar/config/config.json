@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "permisionpart-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/permisionpart/PermisionpartWebPart.js",
+          "manifest": "./src/webparts/permisionpart/PermisionpartWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PermisionpartWebPartStrings": "lib/webparts/permisionpart/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

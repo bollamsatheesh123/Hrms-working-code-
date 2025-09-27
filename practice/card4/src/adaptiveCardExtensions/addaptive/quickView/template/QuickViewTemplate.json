@@ -1,0 +1,64 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "backgroundImage": {
+    "url": "https://images.pexels.com/photos/1921336/pexels-photo-1921336.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+    "fillMode": "cover",
+    "horizontalAlignment": "center",
+    "verticalAlignment": "center"
+  },
+  "body": [
+    {
+      "type": "Container",
+      
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "Enter your details",
+          "weight": "Bolder",
+          "size": "Medium",
+          "wrap": true,
+          "color": "light"   
+        },
+        {
+          "type": "Input.Text",
+          "id": "Title",
+          "placeholder": "Enter Title",
+          "label": "Title"
+        },
+        {
+          "type": "Input.Text",
+          "id": "Name",
+          "placeholder": "Enter your name",
+          "label": "Name"
+        },
+        {
+          "type": "Input.Text",
+          "id": "Email",
+          "placeholder": "Enter your email",
+          "label": "Email",
+          "style": "Email"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Submit",
+      "style": "positive",
+      "data": {
+        "action": "submitUserData"
+      }
+    },
+    {
+      "type": "Action.Submit",
+      "title": "Cancel",
+      "style": "positive",
+      "data": {
+        "action": "cancel"
+      }
+    }
+  ]
+}

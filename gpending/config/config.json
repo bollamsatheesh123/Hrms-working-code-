@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "gpending-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/gpending/GpendingWebPart.js",
+          "manifest": "./src/webparts/gpending/GpendingWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GpendingWebPartStrings": "lib/webparts/gpending/loc/{locale}.js"
+  }
+}

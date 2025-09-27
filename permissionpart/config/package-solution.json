@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "permissionpart-client-side-solution",
+    "id": "6f3d4668-3eb0-482c-bd84-df587a2a0a01",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "permissionpart description"
+      },
+      "longDescription": {
+        "default": "permissionpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "permissionpart Feature",
+        "description": "The feature that activates elements of the permissionpart solution.",
+        "id": "8a32944f-cc42-41e0-9f13-0986b1fb0458",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/permissionpart.sppkg"
+  }
+}

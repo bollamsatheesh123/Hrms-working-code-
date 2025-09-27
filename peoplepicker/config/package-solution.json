@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "peoplepicker-client-side-solution",
+    "id": "a2c4c8f6-9458-42f4-9671-4d049e53ae32",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "peoplepicker description"
+      },
+      "longDescription": {
+        "default": "peoplepicker description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "peoplepicker Feature",
+        "description": "The feature that activates elements of the peoplepicker solution.",
+        "id": "2644ba2b-78f2-4ad7-8767-7f8ea469ea5f",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/peoplepicker.sppkg"
+  }
+}

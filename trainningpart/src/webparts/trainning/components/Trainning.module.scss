@@ -1,0 +1,91 @@
+@import '~@fluentui/react/dist/sass/References.scss'; // Fluent UI theme support
+
+.trainning {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  background-color: rosybrown;
+
+  h2 {
+    color: #0078d4;
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: calc(8 * 40px);
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+
+    li {
+      margin: 0;
+      padding: 10px 12px;
+      background-color: skyblue;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #ccc;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: lighten(skyblue, 15%); // Lighter skyblue on hover
+        cursor: pointer;
+      }
+
+      &:active {
+        background-color: darken(skyblue, 10%); // Darker on click/active
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      .count {
+        background-color:gray;
+        color: white;
+        font-weight: bold;
+        border-radius: 50%;
+        width: 28px;
+        height: 28px;
+        line-height: 28px;
+        text-align: center;
+        margin-right: 12px;
+        user-select: none;
+        flex-shrink: 0;
+      }
+
+      button {
+        background-color: #000000;
+        border: 1px solid #000000;
+        padding: 6px 12px;
+        cursor: pointer;
+        border-radius: 4px;
+        color: white;
+        transition: background-color 0.2s ease;
+
+        &:hover {
+          background-color: orange;
+        }
+
+        &:active {
+          background-color: darkorange;
+        }
+      }
+    }
+  }
+}
+
+.videoPlayer {
+  margin-top: 20px;
+
+  video {
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid #e1dfdd;
+    border-radius: 4px;
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "imagegalary-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/imagegalary/ImagegalaryWebPart.js",
+          "manifest": "./src/webparts/imagegalary/ImagegalaryWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ImagegalaryWebPartStrings": "lib/webparts/imagegalary/loc/{locale}.js"
+  }
+}

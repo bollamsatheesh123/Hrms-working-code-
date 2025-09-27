@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "govtwel-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/govtwel/GovtwelWebPart.js",
+          "manifest": "./src/webparts/govtwel/GovtwelWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GovtwelWebPartStrings": "lib/webparts/govtwel/loc/{locale}.js"
+  }
+}

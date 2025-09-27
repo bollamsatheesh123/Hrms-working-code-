@@ -1,0 +1,55 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.app {
+  .top {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    background-color: orange;
+    color: $ms-color-white;
+    animation: slideDown 0.9s ease-out;
+
+    &:hover {
+      background-color: green;
+    }
+  }
+
+  .Bottom {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    background-color: $ms-color-themePrimary;
+    color: $ms-color-white;
+    animation: slideUp 0.9s ease-out;
+
+    &:hover {
+      background-color: green;
+    }
+  }
+}

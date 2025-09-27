@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "connectable-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/connectable/ConnectableWebPart.js",
+          "manifest": "./src/webparts/connectable/ConnectableWebPart.manifest.json"
+        }
+      ]
+    },
+    "receiver-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/receiver/ReceiverWebPart.js",
+          "manifest": "./src/webparts/receiver/ReceiverWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ConnectableWebPartStrings": "lib/webparts/connectable/loc/{locale}.js",
+    "ReceiverWebPartStrings": "lib/webparts/receiver/loc/{locale}.js"
+  }
+}

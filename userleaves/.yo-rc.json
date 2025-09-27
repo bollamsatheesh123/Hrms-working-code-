@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.20.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "userleaves",
+    "libraryId": "c82c7b61-a593-48f4-a2ef-f6cbbc20cd60",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "userleaves",
+    "solutionShortDescription": "userleaves description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

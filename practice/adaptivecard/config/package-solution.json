@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "adaptivecard-client-side-solution",
+    "id": "ac013d05-3c15-4081-94f5-37a878d9af7c",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "adaptivecard description"
+      },
+      "longDescription": {
+        "default": "adaptivecard description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "adaptivecard Feature",
+        "description": "The feature that activates elements of the adaptivecard solution.",
+        "id": "6dce88c3-bccc-4827-aa4f-18fae4839430",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/adaptivecard.sppkg"
+  }
+}

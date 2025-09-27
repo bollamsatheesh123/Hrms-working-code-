@@ -1,0 +1,30 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://sf71.sharepoint.com/sites/communicationsiteee/Lists/population%20power/AllItems.aspx",
+      "customActions": {
+        "0fa853f5-d22e-4008-8c5b-4345e6d331f9": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "top": " ",
+            "Bottom":" "
+          }
+        }
+      }
+    },
+    "appcustom": {
+      "pageUrl": "https://{tenantDomain}/SitePages/myPage.aspx",
+      "customActions": {
+        "0fa853f5-d22e-4008-8c5b-4345e6d331f9": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "gdmorning-client-side-solution",
+    "id": "caaed5c6-5441-4c17-b458-fd2a28200368",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "gdmorning description"
+      },
+      "longDescription": {
+        "default": "gdmorning description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "gdmorning Feature",
+        "description": "The feature that activates elements of the gdmorning solution.",
+        "id": "b8c7ef66-cd7a-4668-a6e2-5181d17a7f1b",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/gdmorning.sppkg"
+  }
+}

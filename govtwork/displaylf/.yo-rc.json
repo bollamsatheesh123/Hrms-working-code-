@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.20.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "displaylf",
+    "libraryId": "b195f7b3-1fdf-476f-b5b8-c49a4f9388bd",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "displaylf",
+    "solutionShortDescription": "displaylf description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

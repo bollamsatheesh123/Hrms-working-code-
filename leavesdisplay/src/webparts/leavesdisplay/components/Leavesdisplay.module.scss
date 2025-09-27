@@ -1,0 +1,26 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.leavesdisplay {
+  padding: 16px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.heading {
+  margin-bottom: 16px;
+}
+
+.leaveTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leaveTable th,
+.leaveTable td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+.leaveTable th {
+  background-color: #f3f3f3;
+}

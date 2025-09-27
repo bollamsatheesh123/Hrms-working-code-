@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/package-solution.schema.json",
+  "solution": {
+    "name": "mylibrary-library-client-side-solution",
+    "id": "2a5b7212-1edc-45ab-b90f-5e9e777f669a",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "isDomainIsolated": false,
+    "metadata": {
+      "shortDescription": {
+        "default": "MyLibrary library solution"
+      },
+      "longDescription": {
+        "default": "Reusable library components for SPFx"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "developer": {
+      "name": "Your Name or Company",
+      "websiteUrl": "https://yourwebsite.com",
+      "privacyUrl": "https://yourwebsite.com/privacy",
+      "termsOfUseUrl": "https://yourwebsite.com/terms",
+      "mpnId": ""
+    },
+    "webApiPermissionRequests": []
+  }
+}

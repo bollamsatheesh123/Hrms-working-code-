@@ -1,0 +1,19 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "mail-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/mail/MailWebPart.js",
+          "manifest": "./src/webparts/mail/MailWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MailWebPartStrings": "lib/webparts/mail/loc/{locale}.js",
+    "ControlStrings": "node_modules/@pnp/spfx-controls-react/lib/loc/{locale}.js"
+  }
+}

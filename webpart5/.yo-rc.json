@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.14.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "webpart-5",
+    "libraryId": "e68414b1-bf16-4c57-8aba-50b76416cc45",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "webpart-5",
+    "solutionShortDescription": "webpart-5 description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

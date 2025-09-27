@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "displayleaves-client-side-solution",
+    "id": "140850da-b7ac-4686-a47f-7876cd8822f6",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "displayleaves description"
+      },
+      "longDescription": {
+        "default": "displayleaves description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "displayleaves Feature",
+        "description": "The feature that activates elements of the displayleaves solution.",
+        "id": "9ba30fd2-921a-4f4c-bf2e-a10ff9ba9c14",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/displayleaves.sppkg"
+  }
+}

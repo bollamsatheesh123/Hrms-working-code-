@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "mediaa-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/mediaa/MediaaWebPart.js",
+          "manifest": "./src/webparts/mediaa/MediaaWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "MediaaWebPartStrings": "lib/webparts/mediaa/loc/{locale}.js"
+  }
+}

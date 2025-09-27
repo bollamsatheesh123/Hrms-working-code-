@@ -1,0 +1,88 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.mediaa {
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  background-color: darkgray;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+
+  tr {
+    transition: background-color 0.3s ease, color 0.3s ease;
+
+    &:hover {
+      background-color: darksalmon; // light moccasin / warm yellow
+      color: #333; // Optional: darker text color on hover
+    }
+  }
+
+  th,
+  td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+  }
+
+  th {
+    background-color: chocolate;
+  }
+}
+
+
+.videoLink {
+  color: #0078d4;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.2s ease;
+  font-weight: 500;
+  display: inline-block;
+
+  &:hover {
+    color: #005a9e;
+    transform: scale(1.05);
+    text-decoration: underline;
+  }
+}
+
+.videoPlayer {
+  text-align: center;
+  margin-top: 20px;
+  animation: fadeIn 0.5s ease-in-out;
+
+  iframe {
+    border-radius: 6px;
+  }
+}
+
+.closeButton {
+  margin-top: 10px;
+  padding: 6px 12px;
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: #c9302c;
+  }
+}
+
+// Fade-in animation for video player
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

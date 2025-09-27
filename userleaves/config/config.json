@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "userleaves-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/userleaves/UserleavesWebPart.js",
+          "manifest": "./src/webparts/userleaves/UserleavesWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "UserleavesWebPartStrings": "lib/webparts/userleaves/loc/{locale}.js"
+  }
+}

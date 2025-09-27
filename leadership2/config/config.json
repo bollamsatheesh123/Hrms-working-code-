@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "leadership-2-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/leadership2/Leadership2WebPart.js",
+          "manifest": "./src/webparts/leadership2/Leadership2WebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "Leadership2WebPartStrings": "lib/webparts/leadership2/loc/{locale}.js"
+  }
+}

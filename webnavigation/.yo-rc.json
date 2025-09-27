@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "webnavigation",
+    "libraryId": "7efb60c3-99d1-4368-8113-0113dec8ef8c",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "webnavigation",
+    "solutionShortDescription": "webnavigation description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

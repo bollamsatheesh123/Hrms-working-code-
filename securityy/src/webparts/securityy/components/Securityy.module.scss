@@ -1,0 +1,98 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+
+.container {
+  padding: 0px;
+  max-width: 1200px;
+  margin: auto;
+  background-color: bisque;
+}
+
+.cardRow {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 1px; // reduced space between cards
+  flex-wrap: nowrap; // keep all cards in one line
+}
+
+.card {
+  background-color: #fff;
+  padding: 16px;
+  flex: 0 0 23%; // four cards ~23% width each with gap
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-size: 16px;
+  background-color: burlywood;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card li {
+  margin-bottom: 8px;
+}
+
+.card a {
+  color: #0078d4;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+.card a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #0078d4;
+  transition: width 0.3s;
+}
+
+.card a:hover::after {
+  width: 100%;
+}
+
+.socialIcons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.icon {
+  padding: 8px;
+  border-radius: 5px;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s;
+}
+
+.icon:hover {
+  transform: scale(1.05);
+}
+
+.instagram {
+  background-color: #E1306C;
+}
+
+.facebook {
+  background-color: #4267B2;
+}

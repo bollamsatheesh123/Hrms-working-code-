@@ -1,0 +1,70 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.ggage {
+  background-color: bisque;
+  padding: 20px;
+  height: auto; // or use: height: 300px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Animation on load */
+  animation: fadeScaleIn 0.8s ease forwards;
+
+  /* Hover effect */
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0, 120, 212, 0.4); // glowy shadow with SharePoint blue
+    transform: scale(1.05);
+  }
+
+  h3 {
+    margin-bottom: 20px;
+    color: #0078d4; // SharePoint blue
+    font-weight: 600;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  }
+
+  p {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    color:tomato;
+    font-weight: bold;
+
+    animation: blinkGlow 1.5s infinite ease-in-out;
+    text-shadow: 
+      0 0 5px rgba(0, 120, 212, 0.7), 
+      0 0 10px rgba(0, 120, 212, 0.5);
+  }
+}
+
+/* Keyframes for fade and scale in */
+@keyframes fadeScaleIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Keyframes for blinking glowing text */
+@keyframes blinkGlow {
+  0%, 100% {
+    opacity: 1;
+    text-shadow: 
+      0 0 5px rgba(0, 120, 212, 0.7), 
+      0 0 10px rgba(0, 120, 212, 0.5);
+  }
+  50% {
+    opacity: 0.4;
+    text-shadow: 
+      0 0 2px rgba(0, 120, 212, 0.3);
+  }
+}

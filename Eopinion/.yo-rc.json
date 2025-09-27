@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "eopinion",
+    "libraryId": "1a8f0fd2-c48c-444f-a74d-c0f8c8ab1d8f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "eopinion",
+    "solutionShortDescription": "eopinion description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

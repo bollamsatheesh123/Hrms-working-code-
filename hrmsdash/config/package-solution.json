@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "hrmsdash-client-side-solution",
+    "id": "85245974-fde1-41b6-9e69-e6ca071e2546",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "hrmsdash description"
+      },
+      "longDescription": {
+        "default": "hrmsdash description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "hrmsdash Feature",
+        "description": "The feature that activates elements of the hrmsdash solution.",
+        "id": "7b1fc429-6583-44f2-85a0-a464016cb6fa",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/hrmsdash.sppkg"
+  }
+}

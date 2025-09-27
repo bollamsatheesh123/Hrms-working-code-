@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "govtempc",
+    "libraryId": "b2a3c7ab-41ae-43eb-8453-8f1749f4db24",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "govtempc",
+    "solutionShortDescription": "govtempc description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

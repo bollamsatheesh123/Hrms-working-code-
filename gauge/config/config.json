@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "gauge-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/gauge/GaugeWebPart.js",
+          "manifest": "./src/webparts/gauge/GaugeWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GaugeWebPartStrings": "lib/webparts/gauge/loc/{locale}.js"
+  }
+}

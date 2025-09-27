@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "ldata-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/ldata/LdataWebPart.js",
+          "manifest": "./src/webparts/ldata/LdataWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "LdataWebPartStrings": "lib/webparts/ldata/loc/{locale}.js"
+  }
+}

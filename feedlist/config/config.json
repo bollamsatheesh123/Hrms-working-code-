@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "feedlist-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/feedlist/FeedlistWebPart.js",
+          "manifest": "./src/webparts/feedlist/FeedlistWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "FeedlistWebPartStrings": "lib/webparts/feedlist/loc/{locale}.js"
+  }
+}

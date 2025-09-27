@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "gaccepted-client-side-solution",
+    "id": "eb01c251-3a6b-4997-a6a0-1872c96164c6",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "gaccepted description"
+      },
+      "longDescription": {
+        "default": "gaccepted description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "gaccepted Feature",
+        "description": "The feature that activates elements of the gaccepted solution.",
+        "id": "88ca53b6-a061-4fe1-8c09-5d45e959ecaa",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/gaccepted.sppkg"
+  }
+}

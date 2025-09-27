@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "govtnews-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/govtnews/GovtnewsWebPart.js",
+          "manifest": "./src/webparts/govtnews/GovtnewsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GovtnewsWebPartStrings": "lib/webparts/govtnews/loc/{locale}.js"
+  }
+}

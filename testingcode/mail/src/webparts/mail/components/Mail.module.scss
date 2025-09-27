@@ -1,0 +1,29 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+/* Mail.module.scss */
+.mail {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 16px;
+  background-color: #f7f7f7;
+  border-radius: 4px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+.mail label {
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: block;
+  color: #333;
+}
+
+.mail input,
+.mail .ms-TextField,
+.mail .ms-PeoplePicker {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.mail .ms-Button {
+  width: 100%;
+}

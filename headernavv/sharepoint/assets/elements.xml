@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="Headernavv"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ClientSideComponentId="b008a398-4a70-478c-802d-29c7693d4308"
+        ClientSideComponentProperties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </CustomAction>
+</Elements>

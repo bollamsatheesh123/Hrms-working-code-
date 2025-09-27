@@ -1,0 +1,61 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.feedlist {
+  font-family: "Segoe UI", sans-serif;
+  padding: 16px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.feedlist h2 {
+  color: #0078d4;
+  margin-bottom: 16px;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+
+  &:hover {
+    color: chartreuse;
+    text-shadow: 0 0 5px coral, 0 0 10px #ff80ab;
+    cursor: pointer;
+  }
+}
+
+.feedbackTable {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.feedbackTable thead {
+  background-color: #0078d4;
+  color: white;
+}
+
+.feedbackTable th,
+.feedbackTable td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.feedbackTable tbody tr {
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feedbackTable tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+// 🔥 Full row hover effect
+.feedbackTable tbody tr:hover {
+  background-color: #ffe6f0;               // Light pink background
+  color: chocolate;                          // Text color
+  box-shadow: 0 0 10px rgba(255, 64, 129, 0.5); // Glow effect
+  cursor: pointer;
+}
+
+.feedbackTable tbody tr:hover td {
+  text-shadow: 0 0 5px #ff4081, 0 0 10px #ff80ab;
+}
+

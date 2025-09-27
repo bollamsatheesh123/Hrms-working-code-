@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "voteopinion-client-side-solution",
+    "id": "5b12b296-2c37-4447-9ff4-301c83040e02",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "voteopinion description"
+      },
+      "longDescription": {
+        "default": "voteopinion description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "voteopinion Feature",
+        "description": "The feature that activates elements of the voteopinion solution.",
+        "id": "283cef8a-a974-48f9-ad31-05b7b5655dc9",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/voteopinion.sppkg"
+  }
+}

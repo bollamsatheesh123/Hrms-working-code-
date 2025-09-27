@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "webthreetwo-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/webthreetwo/WebthreetwoWebPart.js",
+          "manifest": "./src/webparts/webthreetwo/WebthreetwoWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "WebthreetwoWebPartStrings": "lib/webparts/webthreetwo/loc/{locale}.js"
+  }
+}

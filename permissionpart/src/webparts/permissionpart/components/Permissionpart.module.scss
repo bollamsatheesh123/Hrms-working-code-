@@ -1,0 +1,58 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.permissionpart {
+  overflow: hidden;
+  padding: 1em;
+  color: $ms-color-neutralPrimary;
+
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+
+  // Oval Button Style
+  button {
+    background-color: $ms-color-themeLighter;
+    border: 1px solid $ms-color-themeLight;
+    color: $ms-color-themePrimary;
+    padding: 8px 20px;
+    border-radius: 999px; // Oval shape
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-right: 4px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: $ms-color-themePrimary;
+      color: $ms-color-white;
+      transform: scale(1.05); // Slight grow animation
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcomeImage {
+  width: 100%;
+  max-width: 420px;
+}
+
+.links {
+  a {
+    text-decoration: none;
+    color: $ms-color-themePrimary;
+    transition: color 0.2s ease;
+
+    &:hover {
+      text-decoration: underline;
+      color: $ms-color-themeDark;
+    }
+  }
+}

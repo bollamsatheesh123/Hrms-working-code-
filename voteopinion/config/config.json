@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "voteopinion-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/voteopinion/VoteopinionWebPart.js",
+          "manifest": "./src/webparts/voteopinion/VoteopinionWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "VoteopinionWebPartStrings": "lib/webparts/voteopinion/loc/{locale}.js"
+  }
+}

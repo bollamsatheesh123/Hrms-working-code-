@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "leavesdata-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/leavesdata/LeavesdataWebPart.js",
+          "manifest": "./src/webparts/leavesdata/LeavesdataWebPart.manifest.json"
+        }
+      ]
+    },
+    "leavesdataf-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/leavesdataf/LeavesdatafWebPart.js",
+          "manifest": "./src/webparts/leavesdataf/LeavesdatafWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "LeavesdataWebPartStrings": "lib/webparts/leavesdata/loc/{locale}.js",
+    "LeavesdatafWebPartStrings": "lib/webparts/leavesdataf/loc/{locale}.js"
+  }
+}

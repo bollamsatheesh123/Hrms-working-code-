@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "doughnut-client-side-solution",
+    "id": "2a2cec34-d239-4ae7-b97a-8a1d42124980",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "doughnut description"
+      },
+      "longDescription": {
+        "default": "doughnut description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "doughnut Feature",
+        "description": "The feature that activates elements of the doughnut solution.",
+        "id": "3384411d-32b7-434b-9c9f-55acfccb0a33",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/doughnut.sppkg"
+  }
+}

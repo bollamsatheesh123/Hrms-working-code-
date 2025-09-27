@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "imagebg-client-side-solution",
+    "id": "1bfa200f-402e-4edb-a367-57cbd9e3941b",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "imagebg description"
+      },
+      "longDescription": {
+        "default": "imagebg description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "imagebg Feature",
+        "description": "The feature that activates elements of the imagebg solution.",
+        "id": "48cb89fd-84a8-4a9e-89e7-c5ec50b4d43a",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/imagebg.sppkg"
+  }
+}

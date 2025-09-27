@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.20.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "displayleaves",
+    "libraryId": "140850da-b7ac-4686-a47f-7876cd8822f6",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "displayleaves",
+    "solutionShortDescription": "displayleaves description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

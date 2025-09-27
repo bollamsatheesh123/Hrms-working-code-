@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "voteopinion",
+    "libraryId": "5b12b296-2c37-4447-9ff4-301c83040e02",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "voteopinion",
+    "solutionShortDescription": "voteopinion description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

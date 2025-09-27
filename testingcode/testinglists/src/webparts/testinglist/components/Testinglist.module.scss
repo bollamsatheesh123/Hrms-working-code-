@@ -1,0 +1,29 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.testinglist {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: #f4f6f8;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0078d4; /* Fluent UI blue */
+  }
+
+  .ms-TextField,
+  .ms-Dropdown,
+  .ms-DatePicker,
+  .ms-PeoplePicker {
+    margin-bottom: 15px;
+  }
+
+  button {
+    display: block;
+    margin: 0 auto;
+    min-width: 120px;
+  }
+}

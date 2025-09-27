@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "getprofile-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/getprofile/GetprofileWebPart.js",
+          "manifest": "./src/webparts/getprofile/GetprofileWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GetprofileWebPartStrings": "lib/webparts/getprofile/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "videos-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/videos/VideosWebPart.js",
+          "manifest": "./src/webparts/videos/VideosWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "VideosWebPartStrings": "lib/webparts/videos/loc/{locale}.js"
+  }
+}

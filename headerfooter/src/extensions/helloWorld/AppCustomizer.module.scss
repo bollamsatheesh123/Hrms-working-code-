@@ -1,0 +1,65 @@
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+$primary-color: #ff9800; // Orange
+$accent-color: #ff5722; // Deep Orange
+$highlight-color: #ffc107; // Amber
+$font-color: #ffffff; // White
+
+.app {
+  .top {
+    height: 60px;
+    text-align: center;
+    line-height: 2.5;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, $primary-color, $accent-color);
+    color: $font-color;
+    animation: fadeIn 2s ease-in;
+
+    &:hover {
+      background: linear-gradient(90deg, $accent-color, $highlight-color);
+      transition: background 0.5s ease;
+    }
+  }
+
+  .bottom {
+    height: 40px;
+    text-align: center;
+    line-height: 2.5;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, $accent-color, $primary-color);
+    color: $font-color;
+    animation: slideIn 2s ease-in;
+
+    &:hover {
+      background: linear-gradient(90deg, $highlight-color, $primary-color);
+      transition: background 0.5s ease;
+    }
+  }
+}
+
+// Keyframe animations
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

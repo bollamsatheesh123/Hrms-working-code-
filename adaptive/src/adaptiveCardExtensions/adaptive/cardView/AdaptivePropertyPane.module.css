@@ -1,0 +1,33 @@
+/* AdaptivePropertyPane.module.css or .scss */
+@import '~@microsoft/sp-office-ui-fabric-core/dist/sass/SPFabricCore.scss';
+
+.propertyPanePage {
+    padding: 16px;
+    background-color:red;
+  }
+  
+  .propertyPaneGroup {
+    margin-bottom: 20px;
+  }
+  
+  .propertyPaneField {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .propertyPaneTextField > input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+  }
+  
+  .propertyPaneTextField > input:focus {
+    border-color: #0078d4; /* SharePoint blue */
+    outline: none;
+    box-shadow: 0 0 4px rgba(0, 120, 212, 0.5);
+  }
+  

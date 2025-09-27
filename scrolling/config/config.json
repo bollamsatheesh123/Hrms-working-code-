@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "scrollingrof-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/scrollingrof/ScrollingrofWebPart.js",
+          "manifest": "./src/webparts/scrollingrof/ScrollingrofWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ScrollingrofWebPartStrings": "lib/webparts/scrollingrof/loc/{locale}.js"
+  }
+}

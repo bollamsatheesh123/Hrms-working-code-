@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "cardcount-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/cardcount/CardcountWebPart.js",
+          "manifest": "./src/webparts/cardcount/CardcountWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "CardcountWebPartStrings": "lib/webparts/cardcount/loc/{locale}.js"
+  }
+}

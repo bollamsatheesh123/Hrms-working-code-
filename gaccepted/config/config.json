@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "g-accepted-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/gAccepted/GAcceptedWebPart.js",
+          "manifest": "./src/webparts/gAccepted/GAcceptedWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GAcceptedWebPartStrings": "lib/webparts/gAccepted/loc/{locale}.js"
+  }
+}

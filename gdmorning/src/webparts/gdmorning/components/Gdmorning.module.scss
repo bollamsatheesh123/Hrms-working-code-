@@ -1,0 +1,93 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+/* Gdmorning.module.scss */
+// .gdmorning {
+//   display: block;
+//   width: 100%;
+//   height: auto;
+//   text-align: left;              // ✅ only this one
+//   padding: 12px 16px;
+//   border-radius: 8px;
+//   user-select: none;
+//   box-sizing: border-box;
+
+//   h2 {
+//     margin: 0;
+//     line-height: 1.2;
+//   }
+// }
+
+// .inputBox {
+//   width: 100%;
+//   padding: 8px 12px;
+//   font-size: 16px;
+//   border: 2px solid #0078d4;
+//   border-radius: 4px;
+//   transition: border-color 0.3s ease;
+
+//   &:focus {
+//     outline: none;
+//     border-color: #005a9e;
+//   }
+// }
+
+// .submitButton {
+//   padding: 9px 16px;
+//   background-color: #0078d4;
+//   color: white;
+//   font-weight: 600;
+//   font-size: 16px;
+//   border: none;
+//   border-radius: 4px;
+//   cursor: pointer;
+//   transition: background-color 0.3s ease;
+
+//   &:hover {
+//     background-color: #005a9e;
+//   }
+
+//   &:active {
+//     background-color: #004578;
+//   }
+// }
+
+.gdmorning {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-align: left;
+  user-select: none;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.marqueeContainer {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+}
+
+.marqueeTrack {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scroll-left 30s linear infinite; // Adjust duration for speed
+}
+
+.marqueeText {
+  display: inline-block;
+  margin: 0;
+  padding-right: 100px; // spacing between repeated messages
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

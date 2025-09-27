@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "styles-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/styles/StylesWebPart.js",
+          "manifest": "./src/webparts/styles/StylesWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "StylesWebPartStrings": "lib/webparts/styles/loc/{locale}.js"
+  }
+}

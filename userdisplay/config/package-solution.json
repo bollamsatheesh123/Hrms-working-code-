@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "userdisplay-client-side-solution",
+    "id": "aa2d155c-be60-46d5-8108-aa9946f387fa",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "userdisplay description"
+      },
+      "longDescription": {
+        "default": "userdisplay description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "userdisplay Feature",
+        "description": "The feature that activates elements of the userdisplay solution.",
+        "id": "ea14cf2a-d4a6-4ddc-9c22-0aa1a636b473",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/userdisplay.sppkg"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "opiniongraph-client-side-solution",
+    "id": "e92791be-65d1-4b3f-bd0e-8f44717ea393",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "opiniongraph description"
+      },
+      "longDescription": {
+        "default": "opiniongraph description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "opiniongraph Feature",
+        "description": "The feature that activates elements of the opiniongraph solution.",
+        "id": "2d51eeb1-ad0a-4034-acb2-3684dfd9f2bf",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/opiniongraph.sppkg"
+  }
+}

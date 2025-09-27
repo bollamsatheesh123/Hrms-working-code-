@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "dotgraph-client-side-solution",
+    "id": "7acdd949-8443-4ecc-a3cc-8cd1ee602253",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "dotgraph description"
+      },
+      "longDescription": {
+        "default": "dotgraph description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "dotgraph Feature",
+        "description": "The feature that activates elements of the dotgraph solution.",
+        "id": "d152a49a-2153-4e52-81e9-a90ae6c8b2e8",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/dotgraph.sppkg"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "getpro-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/getpro/GetproWebPart.js",
+          "manifest": "./src/webparts/getpro/GetproWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GetproWebPartStrings": "lib/webparts/getpro/loc/{locale}.js"
+  }
+}

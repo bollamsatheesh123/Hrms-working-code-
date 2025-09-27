@@ -1,0 +1,34 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "User List",
+      "weight": "Bolder",
+      "size": "Medium",
+      "wrap": true
+    },
+    {
+      "type": "Container",
+      "items": [
+        {
+          "type": "TextBlock",
+          "text": "${users[0].Title} - ${users[0].Name}",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "${users[1].Title} - ${users[1].Name}",
+          "wrap": true
+        },
+        {
+          "type": "TextBlock",
+          "text": "${users[2].Title} - ${users[2].Name}",
+          "wrap": true
+        }
+      ]
+    }
+  ]
+}

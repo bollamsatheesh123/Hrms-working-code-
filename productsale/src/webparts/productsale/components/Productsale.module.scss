@@ -1,0 +1,40 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.formContainer {
+  background: linear-gradient(135deg, #f7971e, #ffd200, #f5515f);
+
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  margin: 40px auto;
+  animation: fadeIn 0.7s ease-in-out;
+  transition: all 0.3s ease;
+}
+
+.formContainer:hover {
+  transform: scale(1.01);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.buttonStyle {
+  margin-top: 15px;
+  background-color: #0078d4;
+  border-color: #0078d4;
+  color: white;
+}
+
+.buttonStyle:hover {
+  background-color: #005a9e;
+}

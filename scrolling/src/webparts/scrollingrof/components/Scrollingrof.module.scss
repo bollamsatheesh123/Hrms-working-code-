@@ -1,0 +1,30 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.scrollerContainer {
+  width: 100%;
+  height: 50px;
+  overflow: hidden;
+  background-color: burlywood;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.scrollText {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%; /* start from right outside of container */
+  animation: scrollLeft 25s linear infinite;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #005a9e;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

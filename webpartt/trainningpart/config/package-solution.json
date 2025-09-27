@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "trainningpart-client-side-solution",
+    "id": "6522afa3-6ac1-4456-976a-b3e96aa1b33e",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "trainningpart description"
+      },
+      "longDescription": {
+        "default": "trainningpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "trainningpart Feature",
+        "description": "The feature that activates elements of the trainningpart solution.",
+        "id": "e12fad7f-f3c5-4ebe-9700-c75c6f3b4477",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/trainningpart.sppkg"
+  }
+}

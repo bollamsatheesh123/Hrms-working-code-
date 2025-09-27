@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "govtcoursel-client-side-solution",
+    "id": "7e2c421d-b54f-4ad8-895e-98bc286765f1",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "govtcoursel description"
+      },
+      "longDescription": {
+        "default": "govtcoursel description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "govtcoursel Feature",
+        "description": "The feature that activates elements of the govtcoursel solution.",
+        "id": "1101241d-6b01-48e3-8cf4-cf8dd83a94d3",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/govtcoursel.sppkg"
+  }
+}

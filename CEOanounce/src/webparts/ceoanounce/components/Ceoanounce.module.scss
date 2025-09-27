@@ -1,0 +1,95 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.ceoMessageContainer {
+  padding: 30px;
+  background-color: bisque;
+  border-radius: 12px;
+  min-height: 300px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.4s ease;
+}
+
+.headerRow {
+  display: flex;
+  font-weight: bold;
+  background-color: #005a9e;
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px 8px 0 0;
+  transition: background-color 0.3s ease;
+}
+
+.headerTitle {
+  flex: 2;
+}
+
+.headerMessage {
+  flex: 4;
+}
+
+.headerDate {
+  flex: 2;
+  text-align: right;
+}
+
+.messageItem {
+  display: flex;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  background-color: #ffffff;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+
+  &:hover {
+    background-color: #e6f2ff;
+    transform: translateX(4px);
+  }
+}
+
+.messageTitle {
+  flex: 2;
+  font-weight: 600;
+}
+
+.messageContent {
+  flex: 4;
+  color: #444;
+}
+
+.messageDate {
+  flex: 2;
+  text-align: right;
+  color: #777;
+}
+
+.viewAllButton {
+  margin-top: 12px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  align-self: flex-end;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+
+  &:hover {
+    background-color: #005a9e;
+    transform: scale(1.05);
+  }
+}
+
+.allMessages {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.loading,
+.noData {
+  padding: 20px;
+  font-size: 16px;
+  text-align: center;
+  color: #555;
+}

@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "weather-app",
+    "libraryId": "f737d7c3-fe7b-4c89-947a-4bcdbb3a2009",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "weather-app",
+    "solutionShortDescription": "weather-app description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

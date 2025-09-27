@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "opiniongraph-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/opiniongraph/OpiniongraphWebPart.js",
+          "manifest": "./src/webparts/opiniongraph/OpiniongraphWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "OpiniongraphWebPartStrings": "lib/webparts/opiniongraph/loc/{locale}.js"
+  }
+}

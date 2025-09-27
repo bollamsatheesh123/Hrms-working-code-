@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "userwelcome-client-side-solution",
+    "id": "bb368c98-490d-49c9-a2f5-3481142ee196",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "userwelcome description"
+      },
+      "longDescription": {
+        "default": "userwelcome description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "userwelcome Feature",
+        "description": "The feature that activates elements of the userwelcome solution.",
+        "id": "7cb2fca3-0939-4d77-b369-00737b028791",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/userwelcome.sppkg"
+  }
+}

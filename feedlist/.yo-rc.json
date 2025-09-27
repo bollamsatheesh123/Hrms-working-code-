@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "feedlist",
+    "libraryId": "0f3a4062-0dce-43b6-9deb-84d5df27fc43",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "feedlist",
+    "solutionShortDescription": "feedlist description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "leadership-2-client-side-solution",
+    "id": "7b77f561-05d8-46ca-9b43-aa0f62d3f6cb",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "leadership-2 description"
+      },
+      "longDescription": {
+        "default": "leadership-2 description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "leadership-2 Feature",
+        "description": "The feature that activates elements of the leadership-2 solution.",
+        "id": "c9350f54-2187-4b28-94ec-8113fb6b0010",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/leadership-2.sppkg"
+  }
+}

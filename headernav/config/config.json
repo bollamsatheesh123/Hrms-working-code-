@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "headernav-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/headernav/HeadernavWebPart.js",
+          "manifest": "./src/webparts/headernav/HeadernavWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HeadernavWebPartStrings": "lib/webparts/headernav/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,81 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.search {
+  padding: 10px;
+  background-color: burlywood;
+  height: 35px;
+}
+
+.searchBox {
+  display: flex;
+  gap: 10px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+
+  &:hover {
+    border-color: #0078d4;
+    background-color: #f0f8ff;
+  }
+
+  &:focus {
+    border-color: #005a9e;
+    box-shadow: 0 0 8px rgba(0, 90, 158, 0.6);
+    outline: none;
+    background-color: #e6f0fa;
+  }
+}
+
+.searchButton {
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background-color:hotpink;
+  color: white;
+  transition: background-color 0.3s ease, transform 0.15s ease;
+
+  &:hover {
+    background-color: #005a9e;
+    transform: scale(1.05);
+  }
+
+  &:focus {
+    outline: 2px solid #005a9e;
+    outline-offset: 2px;
+  }
+
+  &:active {
+    transform: scale(0.98);
+    background-color: #004477;
+  }
+}
+
+.searchResults {
+  margin-top: 20px;
+  list-style-type: none;
+  padding-left: 0;
+  height: 40px;
+
+  li {
+    margin-bottom: 10px;
+
+    a {
+      text-decoration: none;
+      color: #0078d4;
+      transition: color 0.3s ease, text-decoration 0.3s ease;
+
+      &:hover {
+        text-decoration: underline;
+        color: #004477;
+      }
+    }
+  }
+}

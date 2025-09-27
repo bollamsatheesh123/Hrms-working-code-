@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "displayleaves-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/displayleaves/DisplayleavesWebPart.js",
+          "manifest": "./src/webparts/displayleaves/DisplayleavesWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DisplayleavesWebPartStrings": "lib/webparts/displayleaves/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,104 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.imagegalary {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #ffa500, #ffcc80);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  max-width: 600px;
+  margin: auto;
+  background-color: red;
+}
+
+.itemsContainer {
+  max-height: 420px; // Show ~6 items (6 x 60px height)
+  overflow-y: auto;
+  padding-right: 5px;
+  margin-bottom: 15px;
+  padding-left: 0;  // Align buttons flush with left edge
+}
+
+.itemsContainer::-webkit-scrollbar {
+  width: 6px;
+}
+
+.itemsContainer::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+}
+
+.item {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 6px 8px;         /* slightly less padding */
+  background-color:violet;
+  border: 1px solid #ffe0b2;
+  border-radius: 6px;
+  margin-bottom: 6px;       /* less margin between items */
+  transition: background-color 0.3s ease;
+  height: 50px;             /* smaller height */
+
+}
+.item:hover {
+  background-color: #ffecb3;
+}
+
+.titleWrapper {
+  flex-grow: 1;  /* Take all available space */
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.buttonWrapper {
+  flex-shrink: 0;  /* Do not shrink */
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Align buttons right */
+  margin-left: 20px; /* Space between title and button */
+}
+
+button {
+  cursor: pointer;
+  padding: 6px 12px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  min-width: 80px;
+}
+
+button:disabled {
+  background-color: #a6a6a6;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: #005a9e;
+  animation: shake 0.4s;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-2px); }
+  50% { transform: translateX(2px); }
+  75% { transform: translateX(-2px); }
+  100% { transform: translateX(0); }
+}
+
+.preview {
+  margin-top: 20px;
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+}
+
+.image {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

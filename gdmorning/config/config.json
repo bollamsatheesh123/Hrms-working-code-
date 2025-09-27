@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "gdmorning-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/gdmorning/GdmorningWebPart.js",
+          "manifest": "./src/webparts/gdmorning/GdmorningWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GdmorningWebPartStrings": "lib/webparts/gdmorning/loc/{locale}.js"
+  }
+}

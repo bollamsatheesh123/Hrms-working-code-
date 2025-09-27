@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "ggage-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/ggage/GgageWebPart.js",
+          "manifest": "./src/webparts/ggage/GgageWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GgageWebPartStrings": "lib/webparts/ggage/loc/{locale}.js"
+  }
+}

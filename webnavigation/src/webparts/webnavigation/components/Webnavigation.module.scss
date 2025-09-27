@@ -1,0 +1,258 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.navBar {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 1px;
+  background-color: #f4f4f4;
+  box-sizing: border-box;
+}
+
+.linkRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px; // vertical x horizontal gap
+  justify-content: flex-start;
+}
+
+/* Common button/tab style */
+.sharedTabStyle {
+  width: 120px;
+  height: 36px;
+  box-sizing: border-box;
+  border-radius: 20px;
+  background-color: #e0e0e0;
+  color: #000;
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+/* Used for normal nav links */
+.link {
+  @extend .sharedTabStyle;
+  border: 2px solid transparent;
+
+  &:hover {
+    background-color: #0078d4;
+    color: #fff;
+    border-color: #0078d4;
+    transform: scale(1.05);
+  }
+
+  &:active {
+    background-color: #005a9e;
+    border-color: #005a9e;
+    transform: scale(0.98);
+  }
+}
+
+/* Used for dropdown-enabled tabs */
+.tab {
+  @extend .sharedTabStyle;
+  position: relative;
+
+  &:hover {
+    background-color: #d0e0f0;
+  }
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 4px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  list-style: none;
+  padding: 0;
+  z-index: 10;
+  min-width: 160px;
+}
+
+.dropdownItem {
+  padding: 10px 16px;
+  font-size: 14px;
+
+  a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+
+    &:hover {
+      background-color: #0078d4;
+      color: white;
+    }
+  }
+}
+
+
+// .navBar {
+//   border: 1px solid #000;
+//   width: 100%;
+//   height: 50px; /* two rows each 25px height */
+//   display: flex;
+//   flex-direction: column;
+//   justify-content: space-between;
+//   box-sizing: border-box;
+//   padding: 0;
+//   margin: 0;
+//   background-color: #f8f8f8; /* subtle background */
+//   user-select: none; /* prevent text selection on tabs */
+// }
+
+// .linkRow {
+//   display: flex;
+//   justify-content: flex-start; /* align links from left */
+//   gap: 8px; /* spacing between tabs */
+//   height: 25px;
+//   line-height: 25px;
+//   padding: 0 8px; /* horizontal padding for the row */
+//   box-sizing: border-box;
+//   overflow-x: auto; /* allow horizontal scrolling if overflow */
+//   scrollbar-width: thin; /* for Firefox */
+//   -ms-overflow-style: auto; /* for IE and Edge */
+// }
+
+// .tab {
+//   position: relative;
+//   border: 1px solid #ccc;
+//   border-radius: 4px;
+//   padding: 0 10px;
+//   cursor: pointer;
+//   display: flex;
+//   align-items: center;
+//   height: 25px;
+//   background-color: #eaeaea;
+//   white-space: nowrap;
+//   transition: background-color 0.3s, border-color 0.3s;
+
+//   &:hover {
+//     border-color: #0078d4;
+//     background-color: #d0e7ff;
+//   }
+
+//   /* Show dropdown when hovered */
+//   &:hover .dropdownMenu {
+//     display: block;
+//   }
+// }
+
+// .link {
+//   flex: 1 1 auto;
+//   text-align: center;
+//   text-decoration: none;
+//   color: black;
+//   font-size: 12px;
+//   white-space: nowrap;
+//   overflow: hidden;
+//   text-overflow: ellipsis;
+//   height: 25px;
+//   line-height: 25px;
+//   padding: 0 4px;
+//   cursor: pointer;
+
+//   border: none; /* remove individual borders to avoid clutter */
+//   background-color: transparent;
+
+//   &:hover {
+//     background-color: transparent;
+//     color: #000;
+//   }
+// }
+
+
+
+
+
+
+// .navBar {
+//   display: flex;
+//   flex-direction: column;
+//   gap: 10px;
+// }
+
+// .linkRow {
+//   display: flex;
+//   gap: 20px;
+// }
+
+// .tab {
+//   position: relative;
+//   border: 1px solid #ccc;  // Border line for each tab
+//   border-radius: 4px;
+//   padding: 5px 10px;
+//   cursor: pointer;
+
+//   &:hover {
+//     border-color: #0078d4;
+//   }
+
+//   // Show dropdown on hover
+//   &:hover .dropdownMenu {
+//     display: block;
+//   }
+// }
+
+// .link {
+//   text-decoration: none;
+//   color: #333;
+//   font-weight: 600;
+// }
+
+// .dropdownMenu {
+//   display: none;  // Hidden by default
+//   position: absolute;
+//   top: 100%;
+//   left: 0;
+//   background-color: white;
+//   border: 1px solid #ccc;
+//   border-radius: 4px;
+//   min-width: 150px;
+//   box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+//   z-index: 10;
+//   margin-top: 5px;
+//   padding: 0;
+//   list-style: none;
+// }
+// .dropdownMenu {
+//   display: none;
+//   position: absolute;
+//   top: 100%;
+//   left: 0;
+//   background: white;
+//   border: 1px solid #ccc;
+//   border-radius: 4px;
+//   min-width: 150px;
+//   box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+//   z-index: 10;
+//   margin-top: 5px;
+//   padding: 0;
+//   list-style: none;
+// }
+
+
+// .dropdownItem {
+//   padding: 8px 12px;
+//   font-size: 14px;
+//   color: #333;
+//   cursor: pointer;
+
+//   &:hover {
+//     background-color: #0078d4;
+//     color: white;
+//   }
+// }

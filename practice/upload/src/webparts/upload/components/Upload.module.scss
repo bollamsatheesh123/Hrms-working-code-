@@ -1,0 +1,30 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.upload {
+  padding: 20px;
+  background-color: grey;
+  border: 1px solid #e1e1e1;
+  border-radius: 4px;
+  max-width: 500px;
+  margin: auto;
+
+  label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .ms-Dropdown-container {
+    margin-bottom: 16px;
+  }
+
+  input[type="file"] {
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  button {
+    margin-top: 12px;
+    background-color: aqua;
+  }
+}

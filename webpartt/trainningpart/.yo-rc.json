@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "trainningpart",
+    "libraryId": "6522afa3-6ac1-4456-976a-b3e96aa1b33e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "trainningpart",
+    "solutionShortDescription": "trainningpart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "speedgraph-client-side-solution",
+    "id": "db571603-c5f5-453f-aa39-3663c79fcacf",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "speedgraph description"
+      },
+      "longDescription": {
+        "default": "speedgraph description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "speedgraph Feature",
+        "description": "The feature that activates elements of the speedgraph solution.",
+        "id": "3df6a7a2-d783-4cdc-86b7-4790e3befb64",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/speedgraph.sppkg"
+  }
+}

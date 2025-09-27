@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "trainning-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/trainning/TrainningWebPart.js",
+          "manifest": "./src/webparts/trainning/TrainningWebPart.manifest.json"
+        }
+      ]
+    },
+    "videoplayer-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/videoplayer/VideoplayerWebPart.js",
+          "manifest": "./src/webparts/videoplayer/VideoplayerWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "TrainningWebPartStrings": "lib/webparts/trainning/loc/{locale}.js",
+    "VideoplayerWebPartStrings": "lib/webparts/videoplayer/loc/{locale}.js"
+  }
+}

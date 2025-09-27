@@ -1,0 +1,57 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+.listss {
+  padding: 20px;
+  background-color: burlywood;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+
+  h2 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 16px;
+  }
+
+  p {
+    font-size: 14px;
+    color: #666;
+    margin: 4px 0;
+  }
+
+  button {
+    background-color: #0078d4;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: background-color 0.2s ease-in-out;
+
+    &:hover {
+      background-color: #005a9e;
+    }
+  }
+
+  ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-top: 16px;
+
+    li {
+      padding: 8px;
+      background-color: antiquewhite;
+      margin-bottom: 6px;
+      border-radius: 4px;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    strong {
+      color: #333;
+    }
+  }
+}

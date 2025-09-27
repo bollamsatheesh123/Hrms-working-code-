@@ -1,0 +1,39 @@
+{
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "type": "AdaptiveCard",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "Enter Employee Details",
+      "weight": "Bolder",
+      "size": "Medium",
+      "wrap": true
+    },
+    {
+      "type": "Input.Text",
+      "id": "title",
+      "placeholder": "Enter title",
+      "label": "Title",
+      "isRequired": true,
+      "errorMessage": "Title is required"
+    },
+    {
+      "type": "Input.Text",
+      "id": "name",
+      "placeholder": "Enter name",
+      "label": "Name",
+      "isRequired": true,
+      "errorMessage": "Name is required"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Save",
+      "data": {
+        "action": "saveData"
+      }
+    }
+  ]
+}

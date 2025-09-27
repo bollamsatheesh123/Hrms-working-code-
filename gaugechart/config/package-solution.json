@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "gaugechart-client-side-solution",
+    "id": "1d50ed3c-a1aa-4a6a-a3aa-722183bf3d00",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "gaugechart description"
+      },
+      "longDescription": {
+        "default": "gaugechart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "gaugechart Feature",
+        "description": "The feature that activates elements of the gaugechart solution.",
+        "id": "ee64cd56-9c52-4f70-bad6-fa7c531a8eea",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/gaugechart.sppkg"
+  }
+}

@@ -1,0 +1,47 @@
+import { IPropertyPaneConfiguration } from '@microsoft/sp-property-pane';
+import { BaseAdaptiveCardExtension } from '@microsoft/sp-adaptive-card-extension-base';
+import { CardView } from './cardView/CardView';
+import { QuickView } from './quickView/QuickView';
+import { AdaptiivePropertyPane } from './AdaptiivePropertyPane';
+
+export interface IAdaptiiveAdaptiveCardExtensionProps {
+  title: string;
+}
+
+export interface IAdaptiiveAdaptiveCardExtensionState {}
+
+const CARD_VIEW_REGISTRY_ID: string = 'Adaptiive_CARD_VIEW';
+export const QUICK_VIEW_REGISTRY_ID: string = 'Adaptiive_QUICK_VIEW';
+
+export default class AdaptiiveAdaptiveCardExtension extends BaseAdaptiveCardExtension<
+  IAdaptiiveAdaptiveCardExtensionProps,
+  IAdaptiiveAdaptiveCardExtensionState
+> {
+  private _deferredPropertyPane: AdaptiivePropertyPane;
+
+  public onInit(): Promise<void> {
+    this.state = {};
+
+    this.cardNavigator.register(CARD_VIEW_REGISTRY_ID, () => new CardView());
+    this.quickViewNavigator.register(QUICK_VIEW_REGISTRY_ID, () => new QuickView());
+
+    return Promise.resolve();
+  }
+
+  protected loadPropertyPaneResources(): Promise<void> {
+    return import(
+      /* webpackChunkName: 'adaptiive-property-pane' */
+      './AdaptiivePropertyPane'
+    ).then((component) => {
+      this._deferredPropertyPane = new component.AdaptiivePropertyPane();
+    });
+  }
+
+  protected renderCard(): string | undefined {
+    return CARD_VIEW_REGISTRY_ID;
+  }
+
+  protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
+    return this._deferredPropertyPane?.getPropertyPaneConfiguration();
+  }
+}

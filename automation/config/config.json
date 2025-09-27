@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "automation-d-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/automationD/AutomationDWebPart.js",
+          "manifest": "./src/webparts/automationD/AutomationDWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "AutomationDWebPartStrings": "lib/webparts/automationD/loc/{locale}.js"
+  }
+}

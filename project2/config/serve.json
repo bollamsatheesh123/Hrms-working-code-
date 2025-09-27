@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://sf71.sharepoint.com/sites/communicationsiteA/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "6b7c0b9d-2cf2-47f2-8190-06d41cdaf319",
+        "PageType": 8,
+        "RootFolder": "/sites/mySite/Lists/MyList",
+        "properties": {
+          "sampleText": "Value"
+        }
+      }
+    },
+    "helloWorld_NewForm": {
+      "pageUrl": "https://sf71.sharepoint.com/sites/communicationsiteA/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "6b7c0b9d-2cf2-47f2-8190-06d41cdaf319",
+        "PageType": 8,
+        "RootFolder": "/sites/mySite/Lists/MyList",
+        "properties": {
+          "sampleText": "Value"
+        }
+      }
+    },
+    "helloWorld_EditForm": {
+      "pageUrl": "https://sf71.sharepoint.com/sites/communicationsiteA/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "6b7c0b9d-2cf2-47f2-8190-06d41cdaf319",
+        "PageType": 6,
+        "RootFolder": "/sites/mySite/Lists/MyList",
+        "ID": 1,
+        "properties": {
+          "sampleText": "Value"
+        }
+      }
+    },
+    "helloWorld_ViewForm": {
+      "pageUrl": "https://sf71.sharepoint.com/sites/communicationsiteA/_layouts/15/SPListForm.aspx",
+      "formCustomizer": {
+        "componentId": "6b7c0b9d-2cf2-47f2-8190-06d41cdaf319",
+        "PageType": 4,
+        "RootFolder": "/sites/mySite/Lists/MyList",
+        "ID": 1,
+        "properties": {
+          "sampleText": "Value"
+        }
+      }
+    }
+  }
+}

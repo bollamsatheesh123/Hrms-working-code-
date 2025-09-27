@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "leaadership",
+    "libraryId": "99bcba61-052e-4ea4-9420-51f197ad5e9f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "leaadership",
+    "solutionShortDescription": "leaadership description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

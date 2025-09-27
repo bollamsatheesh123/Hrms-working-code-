@@ -1,0 +1,94 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.wrapper {
+  padding: 30px;
+  text-align: center;
+  background-color: #ffffff;
+  width: 100%;
+}
+
+.heading {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #004578;
+}
+
+.buttonGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px; /* Tight spacing between cards */
+  justify-items: center;
+}
+
+.flipButton {
+  width: 200px;  /* ↑ Increased width */
+  height: 140px;
+  text-decoration: none;
+  perspective: 1000px;
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+  transition: z-index 0.3s ease;
+}
+
+.flipButton:hover {
+  z-index: 10;
+}
+
+.flipInner {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.flipButton:hover .flipInner {
+  transform: rotateY(180deg);
+}
+
+.front, .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  backface-visibility: hidden;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  padding: 10px;
+  border: 3px double #ccc; /* ★ Double-line border */
+  box-sizing: border-box;
+}
+
+.front {
+  background-color: burlywood;
+  color: #333;
+  transition: border-color 0.3s ease;
+}
+
+.flipButton:hover .front {
+  border-color: #005a9e;
+}
+
+.back {
+  background-color: cadetblue;
+  color: #ffffff;
+  transform: rotateY(180deg);
+  border: 3px double #005a9e;
+  box-sizing: border-box;
+}
+
+.icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.title {
+  text-align: center;
+}

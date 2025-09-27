@@ -1,0 +1,61 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+
+.gpending {
+  background-color: #f0f4f8;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 420px;
+  margin: 40px auto;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  text-align: center;
+
+  animation: fadeInUp 0.8s ease forwards;
+
+  h3 {
+    font-weight: 700;
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+    color: #005a9e; /* SharePoint blue */
+    letter-spacing: 1px;
+  }
+
+  p {
+    font-size: 1.1rem;
+    margin-top: 18px;
+    color: #444;
+  }
+
+  /* Target gauge chart container for pulse effect */
+  #pending-gauge-chart {
+    display: inline-block;
+    animation: pulse 2.5s infinite;
+  }
+}
+
+/* Fade in and move up */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 90, 158, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 15px 15px rgba(0, 90, 158, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 90, 158, 0);
+  }
+}

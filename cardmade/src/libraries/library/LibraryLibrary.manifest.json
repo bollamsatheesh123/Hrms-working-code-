@@ -1,0 +1,9 @@
+{
+  "id": "80133aaa-8577-4178-83d2-ef58728b05e1",
+  "alias": "LibraryLibrary",
+  "componentType": "Library",
+
+  // The "*" signifies that the version should be taken from the package.json
+  "version": "*",
+  "manifestVersion": 2
+}

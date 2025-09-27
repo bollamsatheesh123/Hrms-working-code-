@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "webthree-2-client-side-solution",
+    "id": "9e47c50e-5305-4e73-a4b3-6496104dd41e",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "webthree-2 description"
+      },
+      "longDescription": {
+        "default": "webthree-2 description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "webthree-2 Feature",
+        "description": "The feature that activates elements of the webthree-2 solution.",
+        "id": "f7d4f04f-d87f-4670-a99f-8afccb81c19b",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/webthree-2.sppkg"
+  }
+}
